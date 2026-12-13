@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#EDF0F3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ShiSocial">
+<title>ShiSocial</title>
+<link rel="icon" href="icon-shihanzi.svg">
+<link rel="apple-touch-icon" href="icon-shihanzi.svg">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&f[]=satoshi@400,500,700&display=swap">
+<style>
+:root{
+  --bg:#EDF0F3; --card:#FFFFFF; --ink:#181A1F; --mute:#687080; --line:#DCE1E7;
+  --jade:#12A672; --amber:#B97A10; --r:14px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Satoshi,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Chillax,Satoshi,sans-serif;font-weight:600;margin:0;letter-spacing:-.01em}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid #2E6BE6;outline-offset:2px}
+.wrap{max-width:560px;margin:0 auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(90px + env(safe-area-inset-bottom))}
+
+.top{display:flex;align-items:baseline;gap:10px}
+.top h1{font-size:24px}
+.top .upd{color:var(--mute);font-size:13px;margin-left:auto;text-align:right}
+
+.apps{display:flex;gap:6px;margin:16px 0 4px;overflow-x:auto;scrollbar-width:none}
+.apps button{min-height:38px;padding:0 14px;border-radius:10px;font-weight:600;font-size:14.5px;color:var(--mute);background:transparent;white-space:nowrap}
+.apps button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 2px rgba(24,26,31,.08)}
+.apps .sw{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--c);margin-right:7px;vertical-align:1px}
+
+/* the post you are about to share */
+.card{background:var(--card);border-radius:var(--r);margin-top:14px;overflow:hidden;box-shadow:0 1px 2px rgba(24,26,31,.06),0 8px 24px rgba(24,26,31,.06);border-top:5px solid var(--c)}
+.chead{display:flex;align-items:center;gap:8px;padding:14px 16px 10px;font-size:14px}
+.chead .app{font-weight:700;color:var(--c)}
+.chead .when{color:var(--mute);margin-left:auto}
+.chead .when.due{color:var(--amber);font-weight:700}
+
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip img,.strip video{flex:0 0 auto;height:clamp(220px,calc(100svh - 340px),400px);width:auto;max-width:82%;aspect-ratio:var(--ar,3/4);object-fit:cover;border-radius:10px;background:#E3E7EC;scroll-snap-align:center}
+.strip video{max-width:100%}
+.count{font-size:13px;color:var(--mute);padding:8px 16px 0}
+
+.cbody{padding:12px 16px 16px}
+.cbody h2{font-size:21px;line-height:1.2}
+.cap{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:#3A3F4A;white-space:pre-wrap;word-break:break-word;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.cap.all{display:block}
+.more{font-size:14px;font-weight:600;color:var(--mute);margin-top:4px;min-height:32px}
+
+.share{position:relative;overflow:hidden;width:100%;min-height:56px;margin-top:12px;border-radius:12px;background:var(--c);color:#fff;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center;gap:10px}
+.share:disabled{cursor:default}
+.share .fill{position:absolute;inset:0 auto 0 0;background:rgba(255,255,255,.22);transition:width .25s}
+.share span{position:relative}
+.share.done{background:var(--jade)}
+.row2{display:flex;gap:4px;margin-top:6px}
+.row2 button{flex:1;min-height:44px;border-radius:10px;font-weight:600;font-size:14.5px;color:var(--mute)}
+.row2 button:active{background:#EDF0F3}
+.hint{font-size:13.5px;color:var(--mute);margin-top:10px;text-align:center}
+
+/* later posts */
+.day{font-family:Chillax,Satoshi,sans-serif;font-weight:600;font-size:15px;color:var(--mute);margin:26px 2px 8px}
+.list{background:var(--card);border-radius:var(--r);overflow:hidden}
+.item{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 14px;min-height:72px;border-top:1px solid var(--line)}
+.item:first-child{border-top:0}
+.item:active{background:#F5F7F9}
+.item img,.item .ph{width:46px;height:58px;border-radius:7px;object-fit:cover;background:#E3E7EC;flex:0 0 auto;border-left:3px solid var(--c)}
+.item .t{flex:1;min-width:0}
+.item .n{font-size:17px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item .s{font-size:12.5px;color:var(--mute);margin-top:2px}
+.item .s b{color:var(--c);font-weight:700}
+.item .undo{font-size:14px;font-weight:600;color:var(--mute);padding:10px 4px}
+
+.posted{margin-top:26px}
+.posted > button{font-weight:600;color:var(--mute);min-height:44px;font-size:15px}
+.empty{background:var(--card);border-radius:var(--r);padding:28px 20px;margin-top:14px;text-align:center}
+.empty h2{font-size:20px}
+.empty p{color:var(--mute);margin:6px 0 0}
+
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;border-radius:12px;padding:12px 16px;font-size:15px;display:flex;gap:16px;align-items:center;max-width:calc(100% - 32px);transition:.2s;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{color:#9FE3C6;font-weight:700;min-height:32px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><h1>ShiSocial</h1><div class="upd" id="upd"></div></header>
+  <nav class="apps" id="apps" aria-label="Which app"></nav>
+  <main id="main"></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button id="toastBtn" hidden>Undo</button></div>
+
+<script>
+const DONE_KEY = 'shisocial-posted';
+let DATA = {posts: []}, filter = localStorage.getItem('shisocial-app') || 'all', openId = null, showPosted = false;
+const done = JSON.parse(localStorage.getItem(DONE_KEY) || '{}');
+const files = {};      // id -> {list: File[]|null, got: n, of: n, err}
+const shared = {};     // id -> true once the share menu went through this visit
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const canShareFiles = !!(navigator.canShare && navigator.share);
+
+function when(s){ if(!s) return null; const [d,t]=s.split('T'); const [y,m,dd]=d.split('-').map(Number); const [h,mi]=(t||'0:0').split(':').map(Number); return new Date(y,m-1,dd,h,mi); }
+function dayName(dt){
+  if(!dt) return 'No time set';
+  const a=new Date(); a.setHours(0,0,0,0); const b=new Date(dt); b.setHours(0,0,0,0);
+  const diff=Math.round((b-a)/864e5);
+  if(diff<0) return 'Earlier';
+  if(diff===0) return 'Today';
+  if(diff===1) return 'Tomorrow';
+  return dt.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'short'});
+}
+const hm = dt => dt ? dt.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}) : '';
+const mb = n => n>=1e6 ? (n/1e6).toFixed(n>=1e7?0:1)+' MB' : Math.max(1,Math.round(n/1e3))+' KB';
+function what(p){ const n=p.media.length; return p.kind==='video' ? 'video' : (n===1?'1 picture':n+' pictures'); }
+function saveDone(){ localStorage.setItem(DONE_KEY, JSON.stringify(done)); }
+
+function toast(msg, undo){
+  $('#toastMsg').textContent = msg;
+  const b = $('#toastBtn'); b.hidden = !undo; b.onclick = () => { undo(); hideToast(); };
+  $('#toast').classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(hideToast, undo ? 6000 : 3500);
+}
+function hideToast(){ $('#toast').classList.remove('on'); }
+
+function visible(){ return DATA.posts.filter(p => filter==='all' || p.brand===filter); }
+
+function render(){
+  const all = visible(), left = all.filter(p => !done[p.id]), gone = all.filter(p => done[p.id]);
+  if(!left.find(p => p.id===openId)) openId = left[0]?.id || null;
+  const open = left.find(p => p.id===openId);
+
+  // app switch: only when more than one app has posts
+  const brands = [...new Map(DATA.posts.map(p => [p.brand, p])).values()];
+  $('#apps').innerHTML = brands.length < 2 ? '' :
+    [`<button aria-pressed="${filter==='all'}" data-app="all">All</button>`]
+    .concat(brands.map(p => `<button aria-pressed="${filter===p.brand}" data-app="${p.brand}" style="--c:${p.color}"><span class="sw"></span>${esc(p.app)}</button>`)).join('');
+
+  let h = '';
+  if(open) h += card(open);
+  else h += `<div class="empty"><h2>All posted</h2><p>New posts show up here after the laptop sends the next batch.</p></div>`;
+
+  // the rest, grouped by day
+  const rest = left.filter(p => p !== open);
+  let lastDay = null, inList = false;
+  for(const p of rest){
+    const dt = when(p.when), d = dayName(dt);
+    if(d !== lastDay){ if(inList) h += '</div>'; h += `<h3 class="day">${esc(d)}</h3><div class="list">`; lastDay = d; inList = true; }
+    h += row(p);
+  }
+  if(inList) h += '</div>';
+
+  if(gone.length){
+    h += `<div class="posted"><button data-toggle-posted aria-expanded="${showPosted}">${showPosted?'Hide':'Show'} posted (${gone.length})</button>`;
+    if(showPosted) h += `<div class="list">${gone.map(p => row(p, true)).join('')}</div>`;
+    h += '</div>';
+  }
+  $('#main').innerHTML = h;
+  if(open) prepare(open);
+}
+
+function card(p){
+  const dt = when(p.when), due = dt && dt <= new Date();
+  const media = p.kind==='video'
+    ? `<video src="${esc(p.media[0].url)}" ${p.thumb?`poster="${esc(p.thumb)}"`:''} controls playsinline preload="metadata" style="--ar:9/16"></video>`
+    : p.media.map((m,i) => `<img src="${esc(m.url)}" alt="Picture ${i+1} of ${p.media.length}" loading="${i<2?'eager':'lazy'}" decoding="async">`).join('');
+  const size = p.media.reduce((a,m) => a+m.size, 0);
+  return `<article class="card" style="--c:${p.color}" aria-label="${esc(p.name)}">
+    <div class="chead"><span class="app">${esc(p.app)}</span><span class="when ${due?'due':''}">${due ? 'Due now · '+hm(dt) : esc(dayName(dt))+(dt?' · '+hm(dt):'')}</span></div>
+    <div class="strip">${media}</div>
+    <div class="count">${what(p)} · ${mb(size)}</div>
+    <div class="cbody">
+      <h2>${esc(p.name)}</h2>
+      <button class="share" id="share" data-share="${esc(p.id)}" disabled><span class="fill" id="fill" style="width:8%"></span><span id="shareTxt">Getting ${what(p)} ready</span></button>
+      <div class="row2">
+        <button data-copy="${esc(p.id)}">Copy caption</button>
+        <button data-done="${esc(p.id)}">Mark posted</button>
+      </div>
+      ${p.caption ? `<div class="cap" id="cap">${esc(p.caption)}</div><button class="more" data-more>Show all</button>` : ''}
+      <p class="hint" id="hint">${canShareFiles ? 'Share opens your phone’s share menu. Pick TikTok or Instagram, then paste the caption.' : 'This browser can’t share files. Open the page on your phone.'}</p>
+    </div>
+  </article>`;
+}
+
+function row(p, isDone){
+  const dt = when(p.when);
+  const pic = p.thumb ? `<img src="${esc(p.thumb)}" alt="" loading="lazy">` : `<span class="ph"></span>`;
+  const sub = `<b>${esc(p.app)}</b> · ${dt ? hm(dt) : 'no time set'} · ${what(p)}`;
+  if(isDone) return `<div class="item" style="--c:${p.color}">${pic}<div class="t"><div class="n">${esc(p.name)}</div><div class="s">${sub}</div></div><button class="undo" data-undone="${esc(p.id)}">Undo</button></div>`;
+  return `<button class="item" style="--c:${p.color}" data-open="${esc(p.id)}">${pic}<div class="t"><div class="n">${esc(p.name)}</div><div class="s">${sub}</div></div></button>`;
+}
+
+// Load the files before the Share press: phones only open the share menu straight from a tap,
+// so the files must already be on the phone when the tap comes.
+function prepare(p){
+  let f = files[p.id];
+  if(!f){
+    f = files[p.id] = {list: null, got: 0, of: p.media.length, err: null};
+    Promise.all(p.media.map(async m => {
+      const r = await fetch(m.url); if(!r.ok) throw new Error(r.status);
+      const b = await r.blob(); f.got++; paint(p);
+      const type = b.type && b.type !== 'application/octet-stream' ? b.type :
+        (/\.mp4$/i.test(m.name) ? 'video/mp4' : /\.png$/i.test(m.name) ? 'image/png' : 'image/jpeg');
+      return new File([b], m.name, {type});
+    })).then(list => { f.list = list; paint(p); }, e => { f.err = e; paint(p); });
+  }
+  paint(p);
+}
+
+function paint(p){
+  if(p.id !== openId) return;
+  const f = files[p.id], btn = $('#share'), txt = $('#shareTxt'), fill = $('#fill');
+  if(!btn) return;
+  if(f.err){ btn.disabled = false; txt.textContent = 'Couldn’t load. Tap to try again'; fill.style.width = '0'; return; }
+  if(!f.list){ btn.disabled = true; fill.style.width = Math.max(8, Math.round(100*f.got/f.of)) + '%';
+    txt.textContent = f.of>1 ? `Getting ready · ${f.of - f.got} to go` : 'Getting ready'; return; }
+  btn.disabled = false; fill.style.width = '0';
+  if(!canShareFiles){ txt.textContent = 'Save to this device'; return; }
+  btn.classList.toggle('done', !!shared[p.id]);
+  txt.textContent = shared[p.id] ? 'Posted it? Mark posted' : (p.kind==='video' ? 'Share video' : `Share ${what(p)}`);
+  if(shared[p.id]){ const d = document.querySelector(`[data-done="${CSS.escape(p.id)}"]`);
+    if(d){ d.removeAttribute('data-done'); d.dataset.reshare = p.id; d.textContent = 'Share again'; } }
+}
+
+function copyText(t){
+  try { navigator.clipboard.writeText(t).catch(() => legacyCopy(t)); } catch(e){ legacyCopy(t); }
+}
+function legacyCopy(t){
+  const a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly',''); a.style.position='fixed'; a.style.opacity='0';
+  document.body.appendChild(a); a.select(); try{ document.execCommand('copy'); }catch(e){} a.remove();
+}
+
+function share(p){
+  const f = files[p.id];
+  if(f.err){ delete files[p.id]; prepare(p); return; }
+  if(!f.list) return;
+  if(p.caption) copyText(p.caption);   // same tap, so the caption is ready to paste
+  if(!canShareFiles || !navigator.canShare({files: f.list})){
+    for(const file of f.list){ const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = file.name; a.click(); }
+    toast(p.caption ? 'Saved. Caption copied too' : 'Saved');
+    return;
+  }
+  navigator.share({files: f.list}).then(() => {
+    shared[p.id] = true; paint(p);
+    toast(p.caption ? 'Caption copied. Paste it in the app' : 'Sent to the app');
+  }, e => {
+    if(e && e.name === 'AbortError') return;      // closed the share menu
+    toast('Your phone didn’t accept these files: ' + (e && e.message || 'unknown reason'));
+  });
+}
+
+function markDone(id, on){
+  if(on) done[id] = new Date().toISOString(); else delete done[id];
+  saveDone();
+  if(on){ const p = DATA.posts.find(x => x.id===id); openId = null; render(); window.scrollTo({top:0});
+    toast('Marked posted', () => { delete done[id]; saveDone(); openId = id; render(); }); }
+  else render();
+}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button'); if(!t) return;
+  if(t.dataset.app){ filter = t.dataset.app; localStorage.setItem('shisocial-app', filter); openId = null; render(); return; }
+  if(t.dataset.open){ openId = t.dataset.open; render(); window.scrollTo(0, 0); return; }
+  if(t.dataset.share){ const id = t.dataset.share; if(shared[id]) markDone(id, true); else share(DATA.posts.find(p => p.id===id)); return; }
+  if(t.dataset.reshare){ share(DATA.posts.find(p => p.id===t.dataset.reshare)); return; }
+  if(t.dataset.copy){ const p = DATA.posts.find(p => p.id===t.dataset.copy); copyText(p.caption); toast('Caption copied'); return; }
+  if(t.dataset.done){ markDone(t.dataset.done, true); return; }
+  if(t.dataset.undone){ markDone(t.dataset.undone, false); toast('Back on the list'); return; }
+  if(t.hasAttribute('data-more')){ const c = $('#cap'); const all = c.classList.toggle('all'); t.textContent = all ? 'Show less' : 'Show all'; return; }
+  if(t.hasAttribute('data-toggle-posted')){ showPosted = !showPosted; render(); return; }
+});
+
+fetch('posts.json', {cache: 'no-store'}).then(r => r.json()).then(d => {
+  DATA = d;
+  const b = when(d.built);
+  $('#upd').textContent = b ? 'Updated ' + b.toLocaleDateString('en-GB',{day:'numeric',month:'short'}) + ', ' + hm(b) : '';
+  if(filter !== 'all' && !d.posts.some(p => p.brand===filter)) filter = 'all';
+  render();
+}).catch(() => { $('#main').innerHTML = '<div class="empty"><h2>Couldn’t load the posts</h2><p>Check your connection and pull down to reload.</p></div>'; });
+</script>
+</body>
+</html>
