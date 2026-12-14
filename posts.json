@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T21:14",
+ "built": "2026-12-14T21:35",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -1834,6 +1834,25 @@
     }
    ],
    "thumb": "m/20261214-shikanji-05-kanji-joke-lazy/thumb.jpg"
+  },
+  {
+   "id": "20261214-shihangul-kdrama-lines-15",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "kdrama lines 15",
+   "kind": "video",
+   "when": "2026-12-18T21:30",
+   "caption": "15 Korean lines you've heard in every K-drama 🎬\n감히! gamhi = How dare you! 꺼져! kkeojyeo = Get lost!\n내가 네 아버지다 naega ne abeojida = I'm your father.\nSay each one twice, with the attitude. Which one would you use first?\n#learnkorean #korean #kdrama #koreanwords #koreanlesson #shihangul",
+   "theme": "K-drama",
+   "media": [
+    {
+     "url": "m/20261214-shihangul-kdrama-lines-15/video.mp4",
+     "name": "video.mp4",
+     "size": 5964716
+    }
+   ],
+   "thumb": "m/20261214-shihangul-kdrama-lines-15/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz14-speed-what-s-his-chinese-name",
