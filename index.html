@@ -107,6 +107,10 @@ const shared = {};     // id -> true once the share menu went through this visit
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const canShareFiles = !!(navigator.canShare && navigator.share);
+// Chrome (Android phones, Samsung Internet too) shares at most 10 files at once and says
+// "Permission denied" for more, even though canShare() says yes. Bigger posts get saved instead.
+const SHARE_MAX = /Chrome\//.test(navigator.userAgent) ? 10 : Infinity;
+const tooMany = p => p.media.length > SHARE_MAX;
 
 function when(s){ if(!s) return null; const [d,t]=s.split('T'); const [y,m,dd]=d.split('-').map(Number); const [h,mi]=(t||'0:0').split(':').map(Number); return new Date(y,m-1,dd,h,mi); }
 function dayName(dt){
@@ -123,9 +127,9 @@ const mb = n => n>=1e6 ? (n/1e6).toFixed(n>=1e7?0:1)+' MB' : Math.max(1,Math.rou
 function what(p){ const n=p.media.length; return p.kind==='video' ? 'video' : (n===1?'1 picture':n+' pictures'); }
 function saveDone(){ localStorage.setItem(DONE_KEY, JSON.stringify(done)); }
 
-function toast(msg, undo){
+function toast(msg, undo, label){
   $('#toastMsg').textContent = msg;
-  const b = $('#toastBtn'); b.hidden = !undo; b.onclick = () => { undo(); hideToast(); };
+  const b = $('#toastBtn'); b.hidden = !undo; b.textContent = label || 'Undo'; b.onclick = () => { undo(); hideToast(); };
   $('#toast').classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(hideToast, undo ? 6000 : 3500);
 }
 function hideToast(){ $('#toast').classList.remove('on'); }
@@ -184,7 +188,7 @@ function card(p){
         <button data-done="${esc(p.id)}">Mark posted</button>
       </div>
       ${p.caption ? `<div class="cap" id="cap">${esc(p.caption)}</div><button class="more" data-more>Show all</button>` : ''}
-      <p class="hint" id="hint">${canShareFiles ? 'Share opens your phone’s share menu. Pick TikTok or Instagram, then paste the caption.' : 'This browser can’t share files. Open the page on your phone.'}</p>
+      <p class="hint" id="hint">${canShareFiles && tooMany(p) ? `Phones share at most ${SHARE_MAX} pictures at once, so this saves all ${p.media.length} to your phone. Then open TikTok or Instagram, pick them from your photos in order, and paste the caption.` : canShareFiles ? 'Share opens your phone’s share menu. Pick TikTok or Instagram, then paste the caption.' : 'This browser can’t share files. Open the page on your phone.'}</p>
     </div>
   </article>`;
 }
@@ -222,11 +226,11 @@ function paint(p){
   if(!f.list){ btn.disabled = true; fill.style.width = Math.max(8, Math.round(100*f.got/f.of)) + '%';
     txt.textContent = f.of>1 ? `Getting ready · ${f.of - f.got} to go` : 'Getting ready'; return; }
   btn.disabled = false; fill.style.width = '0';
-  if(!canShareFiles){ txt.textContent = 'Save to this device'; return; }
   btn.classList.toggle('done', !!shared[p.id]);
-  txt.textContent = shared[p.id] ? 'Posted it? Mark posted' : (p.kind==='video' ? 'Share video' : `Share ${what(p)}`);
+  if(!canShareFiles){ txt.textContent = shared[p.id] ? 'Posted it? Mark posted' : 'Save to this device'; return; }
+  txt.textContent = shared[p.id] ? 'Posted it? Mark posted' : tooMany(p) ? `Save ${what(p)} to phone` : (p.kind==='video' ? 'Share video' : `Share ${what(p)}`);
   if(shared[p.id]){ const d = document.querySelector(`[data-done="${CSS.escape(p.id)}"]`);
-    if(d){ d.removeAttribute('data-done'); d.dataset.reshare = p.id; d.textContent = 'Share again'; } }
+    if(d){ d.removeAttribute('data-done'); d.dataset.reshare = p.id; d.textContent = canShareFiles && !tooMany(p) ? 'Share again' : 'Save again'; } }
 }
 
 function copyText(t){
@@ -242,18 +246,28 @@ function share(p){
   if(f.err){ delete files[p.id]; prepare(p); return; }
   if(!f.list) return;
   if(p.caption) copyText(p.caption);   // same tap, so the caption is ready to paste
-  if(!canShareFiles || !navigator.canShare({files: f.list})){
-    for(const file of f.list){ const a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = file.name; a.click(); }
-    toast(p.caption ? 'Saved. Caption copied too' : 'Saved');
-    return;
-  }
+  if(!canShareFiles || tooMany(p) || !navigator.canShare({files: f.list})){ save(p); return; }
   navigator.share({files: f.list}).then(() => {
     shared[p.id] = true; paint(p);
     toast(p.caption ? 'Caption copied. Paste it in the app' : 'Sent to the app');
   }, e => {
     if(e && e.name === 'AbortError') return;      // closed the share menu
-    toast('Your phone didn’t accept these files: ' + (e && e.message || 'unknown reason'));
+    toast('Your phone wouldn’t share these, so save them and pick them in the app', () => save(p), 'Save');
   });
+}
+
+// Download every file, one after another and in order, so they land in the phone's photos
+// oldest first. The first comes straight from the tap; Chrome may ask once to allow the rest.
+function save(p){
+  const list = files[p.id].list;
+  list.forEach((file, i) => setTimeout(() => {
+    const a = document.createElement('a'), u = URL.createObjectURL(file);
+    a.href = u; a.download = file.name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 60000);
+  }, i * 350));
+  shared[p.id] = true; paint(p);
+  const n = list.length, saved = p.kind==='video' ? 'Video' : n===1 ? 'Picture' : n + ' pictures';
+  toast(`${saved} saved to your phone${p.caption ? '. Caption copied too' : ''}`);
 }
 
 function markDone(id, on){
