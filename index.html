@@ -11,7 +11,9 @@
 <link rel="icon" href="icon-shihanzi.svg">
 <link rel="apple-touch-icon" href="phone-icon-180.png">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&f[]=satoshi@400,500,700&display=swap">
+<!-- Fonts load on the side (media=print, then switched on): if fontshare.com is slow or blocked
+     on the phone, the page still draws at once in the phone's own font instead of staying white. -->
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&f[]=satoshi@400,500,700&display=swap" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#EDF0F3; --card:#FFFFFF; --ink:#181A1F; --mute:#687080; --line:#DCE1E7;
