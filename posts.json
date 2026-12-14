@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14T15:53",
+ "built": "2026-12-14T15:55",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -113,6 +113,25 @@
     }
    ],
    "thumb": "m/20261213-shihanzi-03-chinese-is-just-lego-2-melons/thumb.jpg"
+  },
+  {
+   "id": "20261214-shihangul-korean-basics-1-animals",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean basics 1: Animals",
+   "kind": "video",
+   "when": "2026-12-14T17:00",
+   "caption": "6 animals in Korean: how many did you know? 🐯\n개 gae dog, 고양이 goyangi cat, 토끼 tokki rabbit, 곰 gom bear, 돼지 dwaeji pig, 호랑이 horangi tiger.\nFun fact: Korea's Olympic mascots in 1988 and 2018 were both 호랑이.\nComment your score out of 6.\n#learnkorean #korean #koreanwords #koreanforbeginners #hangul #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261214-shihangul-korean-basics-1-animals/video.mp4",
+     "name": "video.mp4",
+     "size": 2710279
+    }
+   ],
+   "thumb": "m/20261214-shihangul-korean-basics-1-animals/thumb.jpg"
   },
   {
    "id": "20261214-shikanji-01-kanji-sea-animals",
@@ -518,23 +537,23 @@
    "thumb": "m/20261213-shihanzi-06-read-the-parts-20-read-the-parts-anim/thumb.jpg"
   },
   {
-   "id": "20261214-shihangul-korean-basics-1-animals",
+   "id": "20261214-shihangul-korean-basics-2-food",
    "brand": "shihangul",
    "app": "ShiHangul",
    "color": "#7F3378",
-   "name": "Korean basics 1: Animals",
+   "name": "Korean basics 2: Food",
    "kind": "video",
    "when": "2026-12-15T17:00",
-   "caption": "6 animals in Korean: how many did you know? 🐯\n개 gae dog, 고양이 goyangi cat, 토끼 tokki rabbit, 곰 gom bear, 돼지 dwaeji pig, 호랑이 horangi tiger.\nFun fact: Korea's Olympic mascots in 1988 and 2018 were both 호랑이.\nComment your score out of 6.\n#learnkorean #korean #koreanwords #koreanforbeginners #hangul #shihangul",
+   "caption": "6 Korean food words you'll use every day 🍚\n밥 bap rice, 빵 ppang bread, 사과 sagwa apple, 우유 uyu milk, 계란 gyeran egg, 물 mul water.\nTip: 밥 is cooked rice and also a whole meal. 밥 먹었어? bap meogeosseo? (Have you eaten?) is how Koreans check on you.\nSave this for your next review.\n#learnkorean #korean #koreanfood #koreanwords #koreanlesson #shihangul",
    "theme": "Basics",
    "media": [
     {
-     "url": "m/20261214-shihangul-korean-basics-1-animals/video.mp4",
+     "url": "m/20261214-shihangul-korean-basics-2-food/video.mp4",
      "name": "video.mp4",
-     "size": 2710279
+     "size": 2399258
     }
    ],
-   "thumb": "m/20261214-shihangul-korean-basics-1-animals/thumb.jpg"
+   "thumb": "m/20261214-shihangul-korean-basics-2-food/thumb.jpg"
   },
   {
    "id": "20261214-shikanji-02-kanji-honest-animal-names",
@@ -935,23 +954,23 @@
    "thumb": "m/20261213-shihanzi-09-body-language-2-mouth/thumb.jpg"
   },
   {
-   "id": "20261214-shihangul-korean-basics-2-food",
+   "id": "20261214-shihangul-korean-basics-3-body",
    "brand": "shihangul",
    "app": "ShiHangul",
    "color": "#7F3378",
-   "name": "Korean basics 2: Food",
+   "name": "Korean basics 3: Your face and body",
    "kind": "video",
    "when": "2026-12-16T17:00",
-   "caption": "6 Korean food words you'll use every day 🍚\n밥 bap rice, 빵 ppang bread, 사과 sagwa apple, 우유 uyu milk, 계란 gyeran egg, 물 mul water.\nTip: 밥 is cooked rice and also a whole meal. 밥 먹었어? bap meogeosseo? (Have you eaten?) is how Koreans check on you.\nSave this for your next review.\n#learnkorean #korean #koreanfood #koreanwords #koreanlesson #shihangul",
+   "caption": "Your face in Korean: 6 words to start with 👂\n눈 nun eye, 코 ko nose, 입 ip mouth, 귀 gwi ear, 손 son hand, 이빨 ippal tooth.\nTip: 눈 also means snow. Same spelling, the sentence tells you which one.\nPractise the letters in ShiHangul (link in bio).\n#learnkorean #korean #hangul #koreanforbeginners #koreanwords #shihangul",
    "theme": "Basics",
    "media": [
     {
-     "url": "m/20261214-shihangul-korean-basics-2-food/video.mp4",
+     "url": "m/20261214-shihangul-korean-basics-3-body/video.mp4",
      "name": "video.mp4",
-     "size": 2399258
+     "size": 2293736
     }
    ],
-   "thumb": "m/20261214-shihangul-korean-basics-2-food/thumb.jpg"
+   "thumb": "m/20261214-shihangul-korean-basics-3-body/thumb.jpg"
   },
   {
    "id": "20261214-shikanji-03-kanji-nature-words",
@@ -1352,23 +1371,23 @@
    "thumb": "m/20261213-shihanzi-08-chinese-is-just-lego-3-city-words/thumb.jpg"
   },
   {
-   "id": "20261214-shihangul-korean-basics-3-body",
+   "id": "20261214-shihangul-korean-basics-4-weather",
    "brand": "shihangul",
    "app": "ShiHangul",
    "color": "#7F3378",
-   "name": "Korean basics 3: Your face and body",
+   "name": "Korean basics 4: Sky and weather",
    "kind": "video",
    "when": "2026-12-17T17:00",
-   "caption": "Your face in Korean: 6 words to start with 👂\n눈 nun eye, 코 ko nose, 입 ip mouth, 귀 gwi ear, 손 son hand, 이빨 ippal tooth.\nTip: 눈 also means snow. Same spelling, the sentence tells you which one.\nPractise the letters in ShiHangul (link in bio).\n#learnkorean #korean #hangul #koreanforbeginners #koreanwords #shihangul",
+   "caption": "Korean sky words, from sun to rainbow 🌈\n해 hae sun, 달 dal moon, 구름 gureum cloud, 비 bi rain, 눈 nun snow, 무지개 mujigae rainbow.\nRemember 눈 from the body words? Eye and snow, one word.\nWhich one did you know already?\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
    "theme": "Basics",
    "media": [
     {
-     "url": "m/20261214-shihangul-korean-basics-3-body/video.mp4",
+     "url": "m/20261214-shihangul-korean-basics-4-weather/video.mp4",
      "name": "video.mp4",
-     "size": 2293736
+     "size": 2516263
     }
    ],
-   "thumb": "m/20261214-shihangul-korean-basics-3-body/thumb.jpg"
+   "thumb": "m/20261214-shihangul-korean-basics-4-weather/thumb.jpg"
   },
   {
    "id": "20261214-shikanji-04-kanji-hand-words",
@@ -1733,25 +1752,6 @@
     }
    ],
    "thumb": "m/20261213-shihanzi-11-read-the-parts-21-read-the-parts-food/thumb.jpg"
-  },
-  {
-   "id": "20261214-shihangul-korean-basics-4-weather",
-   "brand": "shihangul",
-   "app": "ShiHangul",
-   "color": "#7F3378",
-   "name": "Korean basics 4: Sky and weather",
-   "kind": "video",
-   "when": "2026-12-18T17:00",
-   "caption": "Korean sky words, from sun to rainbow 🌈\n해 hae sun, 달 dal moon, 구름 gureum cloud, 비 bi rain, 눈 nun snow, 무지개 mujigae rainbow.\nRemember 눈 from the body words? Eye and snow, one word.\nWhich one did you know already?\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
-   "theme": "Basics",
-   "media": [
-    {
-     "url": "m/20261214-shihangul-korean-basics-4-weather/video.mp4",
-     "name": "video.mp4",
-     "size": 2516263
-    }
-   ],
-   "thumb": "m/20261214-shihangul-korean-basics-4-weather/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-10-side-eye-21-chinese-words-for-when-yo",
