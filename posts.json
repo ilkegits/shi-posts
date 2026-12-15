@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T13:31",
+ "built": "2026-12-15T13:33",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -1709,6 +1709,25 @@
    "thumb": "m/20261213-shihanzi-11-read-the-parts-21-read-the-parts-food/thumb.jpg"
   },
   {
+   "id": "20261215-shihangul-korean-basics-5-colours",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean basics 5: Colours",
+   "kind": "video",
+   "when": "2026-12-18T17:00",
+   "caption": "Six colours in Korean, and they all end the same way 🎨\n빨간색 ppalgansaek red, 주황색 juhwangsaek orange, 노란색 noransaek yellow, 초록색 choroksaek green, 파란색 paransaek blue, 보라색 borasaek purple.\n색 saek means colour, so every one ends in 색.\nWhich one did you know already?\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261215-shihangul-korean-basics-5-colours/video.mp4",
+     "name": "video.mp4",
+     "size": 2427526
+    }
+   ],
+   "thumb": "m/20261215-shihangul-korean-basics-5-colours/thumb.jpg"
+  },
+  {
    "id": "20261214-shihanzi-chinese-basics-1-animals",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -2027,6 +2046,25 @@
     }
    ],
    "thumb": "m/20261213-shihanzi-13-body-language-3-face/thumb.jpg"
+  },
+  {
+   "id": "20261215-shihangul-korean-basics-6-family",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean basics 6: Family",
+   "kind": "video",
+   "when": "2026-12-19T17:00",
+   "caption": "Six family words in Korean 👨‍👩‍👧\n아빠 appa dad, 할머니 halmeoni grandma, 할아버지 harabeoji grandpa, 언니 eonni big sister, 동생 dongsaeng younger sibling, 아기 agi baby.\n언니 is what a girl calls her big sister. Boys say 누나.\nFollow for more Korean basics.\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261215-shihangul-korean-basics-6-family/video.mp4",
+     "name": "video.mp4",
+     "size": 2571836
+    }
+   ],
+   "thumb": "m/20261215-shihangul-korean-basics-6-family/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz01-side-eye-10-chinese-words-for-your-",
@@ -2350,6 +2388,25 @@
    "thumb": "m/20261213-shihanzi-14-chinese-is-just-lego-4-heart-feelings/thumb.jpg"
   },
   {
+   "id": "20261215-shihangul-korean-basics-7-numbers",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean basics 7: Numbers",
+   "kind": "video",
+   "when": "2026-12-20T17:00",
+   "caption": "Count to six in Korean 🔢\n하나 hana, 둘 dul, 셋 set, 넷 net, 다섯 daseot, 여섯 yeoseot.\nThese are the native Korean numbers: you use them to count things and say your age.\nSave this and count along.\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261215-shihangul-korean-basics-7-numbers/video.mp4",
+     "name": "video.mp4",
+     "size": 2000778
+    }
+   ],
+   "thumb": "m/20261215-shihangul-korean-basics-7-numbers/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-20-side-eye-26-chinese-internet-slang-yo",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -2657,6 +2714,25 @@
    "thumb": "m/20261213-shihanzi-16-read-the-parts-22-read-the-parts-oppo/thumb.jpg"
   },
   {
+   "id": "20261215-shihangul-korean-basics-8-school",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean basics 8: School",
+   "kind": "video",
+   "when": "2026-12-21T17:00",
+   "caption": "Six school words in Korean 🎒\n학교 hakgyo school, 책 chaek book, 연필 yeonpil pencil, 가방 gabang bag, 선생님 seonsaengnim teacher, 학생 haksaeng student.\nLearn them with pictures in ShiHangul (link in bio).\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261215-shihangul-korean-basics-8-school/video.mp4",
+     "name": "video.mp4",
+     "size": 2330098
+    }
+   ],
+   "thumb": "m/20261215-shihangul-korean-basics-8-school/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz02-side-eye-11-chinese-words-for-offic",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -2938,6 +3014,25 @@
     }
    ],
    "thumb": "m/20261213-shihanzi-18-body-language-4-hands/thumb.jpg"
+  },
+  {
+   "id": "20261215-shihangul-korean-basics-9-home",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean basics 9: Home",
+   "kind": "video",
+   "when": "2026-12-22T17:00",
+   "caption": "Six home words in Korean 🏠\n집 jip house, 문 mun door, 창문 changmun window, 침대 chimdae bed, 의자 uija chair, 시계 sigye clock.\n창문 is 창 window + 문 door. Koreans call it a window door.\nWhich one did you get?\n#learnkorean #korean #koreanwords #koreanlesson #hangul #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261215-shihangul-korean-basics-9-home/video.mp4",
+     "name": "video.mp4",
+     "size": 2025331
+    }
+   ],
+   "thumb": "m/20261215-shihangul-korean-basics-9-home/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz03-side-eye-6-chinese-words-for-gaming",
