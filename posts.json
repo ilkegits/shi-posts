@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T22:21",
+ "built": "2026-12-20T22:26",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -3643,6 +3643,25 @@
    "thumb": "m/20261220-shihanzi-emperor-good-chinese/thumb.jpg"
   },
   {
+   "id": "20261220-shihangul-read-korean-thin-ears",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "read korean thin ears",
+   "kind": "video",
+   "when": "2026-12-23T23:15",
+   "caption": "Your friend has thin ears 👂\n내 친구는 귀가 얇아. nae chinguneun gwiga yalba.\n= My friend believes anything you tell her.\n귀가 얇다 gwiga yalda, \"thin ears\", means someone who is easily talked into things.\nWho's the thin-eared one in your group?\n#learnkorean #korean #hangul #koreanidioms #koreanlesson",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261220-shihangul-read-korean-thin-ears/video.mp4",
+     "name": "video.mp4",
+     "size": 1720718
+    }
+   ],
+   "thumb": "m/20261220-shihangul-read-korean-thin-ears/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz17-deep-words-chinese-idioms-with-a-wh",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -3906,6 +3925,25 @@
    "thumb": "m/20261220-shihanzi-emperor-cow/thumb.jpg"
   },
   {
+   "id": "20261220-shihangul-read-korean-short-mouth",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "read korean short mouth",
+   "kind": "video",
+   "when": "2026-12-24T23:15",
+   "caption": "His mouth is short 🥢\n내 동생은 입이 짧아. nae dongsaengeun ibi jjalba.\n= My little brother is a picky eater.\n입이 짧다 ibi jjalda, \"a short mouth\", means someone who eats little or is fussy about food.\nAre you short-mouthed too?\n#learnkorean #korean #hangul #koreanidioms #koreanlesson",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261220-shihangul-read-korean-short-mouth/video.mp4",
+     "name": "video.mp4",
+     "size": 1882766
+    }
+   ],
+   "thumb": "m/20261220-shihangul-read-korean-short-mouth/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz16-deep-words-chinese-words-about-time",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -4136,6 +4174,25 @@
    "thumb": "m/20261220-shihanzi-emperor-parents/thumb.jpg"
   },
   {
+   "id": "20261220-shihangul-read-korean-big-liver",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "read korean big liver",
+   "kind": "video",
+   "when": "2026-12-25T23:15",
+   "caption": "Your liver is really big 😳\n너 진짜 간이 커. neo jinjja gani keo.\n= Wow, you've got some nerve.\n간이 크다 gani keuda, \"a big liver\", means bold, even a little reckless.\nWhat's the boldest thing you've done?\n#learnkorean #korean #hangul #koreanidioms #shihangul",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261220-shihangul-read-korean-big-liver/video.mp4",
+     "name": "video.mp4",
+     "size": 1616452
+    }
+   ],
+   "thumb": "m/20261220-shihangul-read-korean-big-liver/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz07-side-eye-4-passive-aggressive-chine",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -4281,6 +4338,25 @@
     }
    ],
    "thumb": "m/20261220-shihanzi-emperor-lose-your-head/thumb.jpg"
+  },
+  {
+   "id": "20261220-shihangul-read-korean-thick-face",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "read korean thick face",
+   "kind": "video",
+   "when": "2026-12-26T23:15",
+   "caption": "His face is thick 🙄\n그 사람 얼굴이 두꺼워. geu saram eolguri dukkeowo.\n= That guy has no shame at all.\n얼굴이 두껍다 eolguri dukkeopda, \"a thick face\", means shameless.\nWe all know one thick-faced person.\n#learnkorean #korean #hangul #koreanidioms #koreanlesson",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261220-shihangul-read-korean-thick-face/video.mp4",
+     "name": "video.mp4",
+     "size": 1811215
+    }
+   ],
+   "thumb": "m/20261220-shihangul-read-korean-thick-face/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz08-side-eye-8-chinese-insults-that-are",
