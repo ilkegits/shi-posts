@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T16:01",
+ "built": "2026-12-22T16:03",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -3450,6 +3450,25 @@
    "thumb": "m/20261219-shihanzi-one-tone-away-01-qingwen/thumb.jpg"
   },
   {
+   "id": "20261222-shihangul-kdrama-lines-romance-10",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "kdrama lines romance 10",
+   "kind": "video",
+   "when": "2026-12-22T22:30",
+   "caption": "10 love lines from every K-drama 💌\n보고 싶었어 bogo sipeosseo = I missed you. 가지 마 gaji ma = Don't go.\n사랑해 saranghae = I love you.\nSay each one twice, like the lead. Which one would you say first?\n#learnkorean #korean #kdrama #koreanwords #shihangul",
+   "theme": "K-drama",
+   "media": [
+    {
+     "url": "m/20261222-shihangul-kdrama-lines-romance-10/video.mp4",
+     "name": "video.mp4",
+     "size": 4124994
+    }
+   ],
+   "thumb": "m/20261222-shihangul-kdrama-lines-romance-10/thumb.jpg"
+  },
+  {
    "id": "20261214-shihangul-read-korean-hungry-die",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -3937,6 +3956,25 @@
    "thumb": "m/20261220-shihanzi-emperor-good-chinese/thumb.jpg"
   },
   {
+   "id": "20261222-shihangul-kdrama-lines-drama-life-10",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "kdrama lines drama life 10",
+   "kind": "video",
+   "when": "2026-12-23T22:30",
+   "caption": "10 Korean lines you hear in every K-drama 🎬\n대박! daebak = No way, amazing! 헐 heol = What?!\n밥 먹었어? bap meogeosseo = Have you eaten?\nSay each one twice, with the attitude. Which one do you use most?\n#learnkorean #korean #kdrama #koreanphrases #koreanlesson",
+   "theme": "K-drama",
+   "media": [
+    {
+     "url": "m/20261222-shihangul-kdrama-lines-drama-life-10/video.mp4",
+     "name": "video.mp4",
+     "size": 3648979
+    }
+   ],
+   "thumb": "m/20261222-shihangul-kdrama-lines-drama-life-10/thumb.jpg"
+  },
+  {
    "id": "20261220-shihangul-read-korean-thin-ears",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -4364,6 +4402,25 @@
     }
    ],
    "thumb": "m/20261220-shihanzi-emperor-cow/thumb.jpg"
+  },
+  {
+   "id": "20261222-shihangul-kdrama-lines-kpop-fan-10",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "kdrama lines kpop fan 10",
+   "kind": "video",
+   "when": "2026-12-24T22:30",
+   "caption": "10 Korean words every K-pop fan knows 🎤\n오빠! oppa = older brother. 화이팅! hwaiting = You can do it!\n최애가 누구야? choeaega nuguya = Who's your bias?\nShout them twice. Drop your 최애 below 👇\n#learnkorean #korean #kpop #koreanwords #shihangul",
+   "theme": "K-drama",
+   "media": [
+    {
+     "url": "m/20261222-shihangul-kdrama-lines-kpop-fan-10/video.mp4",
+     "name": "video.mp4",
+     "size": 3901999
+    }
+   ],
+   "thumb": "m/20261222-shihangul-kdrama-lines-kpop-fan-10/thumb.jpg"
   },
   {
    "id": "20261220-shihangul-read-korean-short-mouth",
