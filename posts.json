@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T02:43",
+ "built": "2026-12-23T02:48",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -4815,6 +4815,25 @@
    "thumb": "m/20261222-shihanzi-newpixel-hotpot-bill/thumb.jpg"
   },
   {
+   "id": "20261223-shikanji-pixel-cafe-osusume",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Pixel · Asking what’s good",
+   "kind": "video",
+   "when": "2026-12-25T19:30",
+   "caption": "Can’t read the menu? Ask this in Japanese 🍵\n\nおすすめは何ですか？ osusume wa nan desu ka = What do you recommend?\n甘さ控えめにできますか？ amasa hikaeme ni dekimasu ka = Can you make it less sweet?\nそれにします！ sore ni shimasu = I’ll have that!\n\nSave this for your trip.\n#learnjapanese #japanese #japanesephrases #japaneselesson #shikanji",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shikanji-pixel-cafe-osusume/video.mp4",
+     "name": "video.mp4",
+     "size": 2288952
+    }
+   ],
+   "thumb": "m/20261223-shikanji-pixel-cafe-osusume/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz06-side-eye-13-things-your-chinese-mum",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -5125,6 +5144,25 @@
     }
    ],
    "thumb": "m/20261223-shikanji-blocks-7/thumb.jpg"
+  },
+  {
+   "id": "20261223-shikanji-pixel-tokyo-directions",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Pixel · Asking for directions",
+   "kind": "video",
+   "when": "2026-12-26T19:30",
+   "caption": "Lost in Tokyo? Say this 🗼\n\n道に迷いました。 michi ni mayoimashita = I’m lost.\n駅はどこですか？ eki wa doko desu ka = Where is the station?\n右に曲がってね。 migi ni magatte ne = Turn right.\n\nWould you have gone left too?\n#learnjapanese #japanese #japanesephrases #japaneselesson #shikanji",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shikanji-pixel-tokyo-directions/video.mp4",
+     "name": "video.mp4",
+     "size": 1874625
+    }
+   ],
+   "thumb": "m/20261223-shikanji-pixel-tokyo-directions/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz07-side-eye-4-passive-aggressive-chine",
@@ -5439,6 +5477,44 @@
    "thumb": "m/20261223-shikanji-blocks-8/thumb.jpg"
   },
   {
+   "id": "20261223-shihangul-pixel-han-new-friend",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Pixel · Making a friend",
+   "kind": "video",
+   "when": "2026-12-27T19:30",
+   "caption": "Why Koreans ask your age right away 🌉\n\n몇 살이에요? myeot sarieyo = How old are you?\n동갑이네요! donggabineyo = We’re the same age!\n말 놓을까요? mal noeulkkayo = Shall we talk casually?\n\nSame age = instant friends.\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shihangul-pixel-han-new-friend/video.mp4",
+     "name": "video.mp4",
+     "size": 1918049
+    }
+   ],
+   "thumb": "m/20261223-shihangul-pixel-han-new-friend/thumb.jpg"
+  },
+  {
+   "id": "20261223-shikanji-pixel-onsen-milk",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Pixel · What to drink after an onsen",
+   "kind": "video",
+   "when": "2026-12-27T19:30",
+   "caption": "The best part of a Japanese hot spring comes after it 🥛♨️\n\nのどがかわきました。 nodo ga kawakimashita = I’m thirsty.\n一気に飲んで！ ikki ni nonde = Drink it in one go!\nもう一本ください！ mō ippon kudasai = One more bottle, please!\n\nPlain milk or coffee milk?\n#learnjapanese #japanese #japanesephrases #japaneselesson #shikanji",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shikanji-pixel-onsen-milk/video.mp4",
+     "name": "video.mp4",
+     "size": 1869326
+    }
+   ],
+   "thumb": "m/20261223-shikanji-pixel-onsen-milk/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz08-side-eye-8-chinese-insults-that-are",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -5739,6 +5815,25 @@
     }
    ],
    "thumb": "m/20261223-shikanji-blocks-6/thumb.jpg"
+  },
+  {
+   "id": "20261223-shihanzi-pixel-boba-wechat",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Pixel · Asking for someone’s WeChat",
+   "kind": "video",
+   "when": "2026-12-28T19:30",
+   "caption": "How to ask for someone’s WeChat in Chinese 🧋📱\n\n能加个微信吗？ néng jiā ge wēixìn ma = Can I add you on WeChat?\n你扫我，还是我扫你？ nǐ sǎo wǒ, háishi wǒ sǎo nǐ = Do you scan me, or do I scan you?\n加好了！ jiā hǎo le = Added!\n\nWould you dare to ask?\n#learnchinese #mandarin #chinesephrases #chineselesson #shihanzi",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shihanzi-pixel-boba-wechat/video.mp4",
+     "name": "video.mp4",
+     "size": 2127486
+    }
+   ],
+   "thumb": "m/20261223-shihanzi-pixel-boba-wechat/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz09-side-eye-9-chinese-words-for-people",
@@ -6073,6 +6168,44 @@
    "thumb": "m/20261223-shikanji-blocks-11/thumb.jpg"
   },
   {
+   "id": "20261223-shihangul-pixel-kbbq-free-banchan",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Pixel · Free side dishes",
+   "kind": "video",
+   "when": "2026-12-29T19:30",
+   "caption": "The best word in a Korean restaurant is 공짜 🥬\n\n반찬 더 주세요! banchan deo juseyo = More side dishes, please!\n얼마예요? eolmayeyo = How much is it?\n공짜예요! gongjjayeyo = It’s free!\n\nWhich side dish would you ask for again?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shihangul-pixel-kbbq-free-banchan/video.mp4",
+     "name": "video.mp4",
+     "size": 1695155
+    }
+   ],
+   "thumb": "m/20261223-shihangul-pixel-kbbq-free-banchan/thumb.jpg"
+  },
+  {
+   "id": "20261223-shihanzi-pixel-teahouse-bill-fight",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Pixel · Fighting over the bill",
+   "kind": "video",
+   "when": "2026-12-29T19:30",
+   "caption": "In China, the real fight starts when the bill comes 🍵🥊\n\n我请客！ wǒ qǐngkè = It’s on me!\n别跟我抢！ bié gēn wǒ qiǎng = Don’t fight me for it!\n我已经付了。 wǒ yǐjīng fù le = I already paid.\n\nWho wins in your family?\n#learnchinese #mandarin #chinesephrases #chineselesson #shihanzi",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shihanzi-pixel-teahouse-bill-fight/video.mp4",
+     "name": "video.mp4",
+     "size": 1603920
+    }
+   ],
+   "thumb": "m/20261223-shihanzi-pixel-teahouse-bill-fight/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-19-side-eye-25-chinese-words-for-scaredy",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -6325,6 +6458,44 @@
     }
    ],
    "thumb": "m/20261214-shikanji-insults-that-sound-like-poetry-1/thumb.jpg"
+  },
+  {
+   "id": "20261223-shihangul-pixel-cafe-wifi",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Pixel · Asking for the Wi-Fi",
+   "kind": "video",
+   "when": "2026-12-30T19:30",
+   "caption": "The Wi-Fi password in this Korean café is a trap ☕📶\n\n와이파이 있어요? waipai isseoyo = Do you have Wi-Fi?\n비밀번호가 뭐예요? bimilbeonhoga mwoyeyo = What’s the password?\n커피 한 잔 더 주세요! keopi han jan deo juseyo = One more coffee, please!\n\nWould you have ordered one too?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shihangul-pixel-cafe-wifi/video.mp4",
+     "name": "video.mp4",
+     "size": 2138059
+    }
+   ],
+   "thumb": "m/20261223-shihangul-pixel-cafe-wifi/thumb.jpg"
+  },
+  {
+   "id": "20261223-shihanzi-pixel-harbin-long-johns",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Pixel · When a Chinese auntie sees you in winter",
+   "kind": "video",
+   "when": "2026-12-30T19:30",
+   "caption": "Every Chinese auntie in winter: are you wearing long johns? 🥶\n\n穿秋裤了吗？ chuān qiūkù le ma = Are you wearing long johns?\n多穿点！ duō chuān diǎn = Wear more layers!\n多喝热水！ duō hē rè shuǐ = Drink more hot water!\n\nWho says this to you?\n#learnchinese #mandarin #chinesephrases #chineselesson #shihanzi",
+   "theme": "Pixel",
+   "media": [
+    {
+     "url": "m/20261223-shihanzi-pixel-harbin-long-johns/video.mp4",
+     "name": "video.mp4",
+     "size": 2122653
+    }
+   ],
+   "thumb": "m/20261223-shihanzi-pixel-harbin-long-johns/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-22-side-eye-27-chinese-words-for-fake-fr",
