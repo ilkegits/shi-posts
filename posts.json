@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T21:32",
+ "built": "2026-12-24T21:36",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -4220,7 +4220,7 @@
     {
      "url": "m/20261223-shikanji-blocks-9/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 178545
+     "size": 160204
     },
     {
      "url": "m/20261223-shikanji-blocks-9/photo02.jpg",
@@ -4789,7 +4789,7 @@
     {
      "url": "m/20261223-shikanji-blocks-5/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 179714
+     "size": 161364
     },
     {
      "url": "m/20261223-shikanji-blocks-5/photo02.jpg",
@@ -5139,7 +5139,7 @@
     {
      "url": "m/20261223-shikanji-blocks-7/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 201577
+     "size": 183318
     },
     {
      "url": "m/20261223-shikanji-blocks-7/photo02.jpg",
@@ -5470,7 +5470,7 @@
     {
      "url": "m/20261223-shikanji-blocks-8/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 169587
+     "size": 151321
     },
     {
      "url": "m/20261223-shikanji-blocks-8/photo02.jpg",
@@ -5810,7 +5810,7 @@
     {
      "url": "m/20261223-shikanji-blocks-6/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 175181
+     "size": 156944
     },
     {
      "url": "m/20261223-shikanji-blocks-6/photo02.jpg",
@@ -6161,7 +6161,7 @@
     {
      "url": "m/20261223-shikanji-blocks-11/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 182153
+     "size": 163860
     },
     {
      "url": "m/20261223-shikanji-blocks-11/photo02.jpg",
@@ -6726,7 +6726,7 @@
     {
      "url": "m/20261223-shikanji-blocks-10/photo01.jpg",
      "name": "photo01.jpg",
-     "size": 177524
+     "size": 159352
     },
     {
      "url": "m/20261223-shikanji-blocks-10/photo02.jpg",
@@ -6967,6 +6967,55 @@
    "thumb": "m/20261223-shihangul-blocks-11/thumb.jpg"
   },
   {
+   "id": "20261224-shihangul-emperor-six-years",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "He ruled for six years. Your diet lasted six hours",
+   "kind": "photos",
+   "when": "2027-01-01T18:00",
+   "caption": "He ruled for six years. Your diet lasted six hours 👑\n시작이 반이다 sijagi banida = starting is half of it\n용두사미 yongdusami = dragon’s head, snake’s tail\n빈 수레가 요란하다 bin surega yoranhada = an empty cart is the loudest\n우물 안 개구리 umul an gaeguri = a frog in a well\n누워서 침 뱉기 nuwoseo chim baetgi = spitting while lying on your back\nHow is your New Year’s plan going?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 459534
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 438113
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 323284
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 346272
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 454455
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 324068
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-six-years/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 385340
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-six-years/thumb.jpg"
+  },
+  {
    "id": "20261223-shihanzi-blocks-4",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -7004,6 +7053,45 @@
     }
    ],
    "thumb": "m/20261223-shihanzi-blocks-4/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-12",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 12 · Japanese words for winter",
+   "kind": "photos",
+   "when": "2027-01-01T18:30",
+   "caption": "In Japanese, an icicle is an \"ice pillar\" 🧊\n吹雪 fubuki = blizzard (吹 blowing + 雪 snow)\n氷柱 tsurara = icicle (氷 ice + 柱 pillar)\n時雨 shigure = passing winter shower (時 time + 雨 rain)\nIs it snowing where you are?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-12/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 156367
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-12/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 186288
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-12/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 153359
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-12/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 171227
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-12/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 207396
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-12/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-17-side-eye-24-chinese-words-for-your-di",
@@ -7104,6 +7192,104 @@
    "thumb": "m/20261223-shihangul-hangul-side-eye-20/thumb.jpg"
   },
   {
+   "id": "20261224-shikanji-kanji-side-eye-20",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for the internet",
+   "kind": "photos",
+   "when": "2027-01-01T20:00",
+   "caption": "In Japanese, \"lol\" is grass 🌱\n\n炎上 enjō · 草 kusa · 推し oshi · 神回 kamikai · 沼 numa\n\nWhich 沼 are you stuck in?\n\nCover: Utagawa Hiroshige, “Minowa, Kanasugi and Mikawashima” (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 579843
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 395020
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 458335
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 428522
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 435203
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 390983
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-20/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 325733
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-20/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-snooze",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "He was born a farmer and ruled Japan. You hit snooze",
+   "kind": "photos",
+   "when": "2027-01-01T21:15",
+   "caption": "He was born a farmer and ruled Japan. You hit snooze ⏰\n三日坊主 mikka bōzu = a monk for three days\n石の上にも三年 ishi no ue ni mo sannen = three years, even on a stone\n猿も木から落ちる saru mo ki kara ochiru = even monkeys fall from trees\n井の中の蛙 i no naka no kawazu = a frog in a well\n猫に小判 neko ni koban = gold coins for a cat\nWhich one hurt the most?\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 394275
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 440333
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 450925
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 453875
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 437831
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 461881
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-snooze/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 408556
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-snooze/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-16",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7141,6 +7327,182 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-16/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-emperor-resolutions",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Your New Year’s resolution, roasted in Chinese",
+   "kind": "photos",
+   "when": "2027-01-01T22:30",
+   "caption": "Your New Year’s resolution, roasted in Chinese 🎆\n三天打鱼两天晒网 sān tiān dǎ yú, liǎng tiān shài wǎng = three days fishing, two days drying the nets\n虎头蛇尾 hǔ tóu shé wěi = tiger’s head, snake’s tail\n半途而废 bàn tú ér fèi = giving up halfway\n说话不算话 shuō huà bú suàn huà = your words don’t count\n下次一定 xià cì yídìng = next time, definitely\nHow long did yours last? Be honest.\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 475869
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 223500
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 340430
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 209006
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 246605
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 429188
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-resolutions/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 263361
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-resolutions/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-emperor-side-dish",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Koreans can insult you with a side dish",
+   "kind": "photos",
+   "when": "2027-01-02T18:00",
+   "caption": "Koreans can insult you with a side dish 🥬\n싱거운 사람 singgeoun saram = a person without salt\n찬밥 신세 chanbap sinse = the fate of cold rice\n파김치 pagimchi = green onion kimchi\n콩가루 집안 konggaru jiban = a bean powder family\n호박씨 까다 hobakssi kkada = shelling pumpkin seeds\nWhich side dish are you today?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 795153
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 557257
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 448991
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 480115
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 478154
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 322805
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-side-dish/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 483507
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-side-dish/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-blocks-5",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Block by block 5 · Chinese words for food",
+   "kind": "photos",
+   "when": "2027-01-02T18:30",
+   "caption": "In Chinese, a potato is an \"earth bean\" 🥔\n土豆 tǔdòu = potato (土 earth + 豆 bean)\n花生 huāshēng = peanut (花 flower + 生 to give birth)\n火锅 huǒguō = hot pot (火 fire + 锅 pot)\nWhich one are you eating tonight?\n#learnchinese #chinese #mandarin #hanzi #chinesewords #shihanzi",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-blocks-5/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 144021
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-5/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 138349
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-5/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 171675
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-5/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 133462
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-5/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 192958
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-blocks-5/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-13",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 13 · Japanese words for more animals",
+   "kind": "photos",
+   "when": "2027-01-02T18:30",
+   "caption": "In Japanese, a hedgehog is a \"needle mouse\" 🦔\n針鼠 harinezumi = hedgehog (針 needle + 鼠 mouse)\n山羊 yagi = goat (山 mountain + 羊 sheep)\n穴熊 anaguma = badger (穴 hole + 熊 bear)\nWhich one did you guess?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-13/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 179249
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-13/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 197419
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-13/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 159615
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-13/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 170268
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-13/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 204050
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-13/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-25-side-eye-19-things-relatives-ask-at-c",
@@ -7192,6 +7554,153 @@
    "thumb": "m/20261213-shihanzi-25-side-eye-19-things-relatives-ask-at-c/thumb.jpg"
   },
   {
+   "id": "20261224-shihangul-hangul-side-eye-21",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean words for liars",
+   "kind": "photos",
+   "when": "2027-01-02T20:00",
+   "caption": "Ate the chicken? In Korean you show a duck’s foot 🦆\n\n핑계 pinggye · 거짓말 geojinmal · 뻥 ppeong · 오리발 oribal · 시치미 sichimi\n\nWhich one did you hear today?\n\nCover: Kim Deuk‑sin, “Pajeokdo” (public domain).\n\n#learnkorean #korean #koreanwords #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 525483
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 420657
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 320606
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 285684
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 397304
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 308730
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-21/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 365818
+    }
+   ],
+   "thumb": "m/20261224-shihangul-hangul-side-eye-21/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-kanji-side-eye-21",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for your first week at the gym",
+   "kind": "photos",
+   "when": "2027-01-02T20:00",
+   "caption": "Loving sugar makes you a member of the \"sweet party\" 🍰\n\n運動不足 undōbusoku · 筋肉痛 kinnikutsū · 甘党 amatō · 食べ過ぎ tabesugi · 体重計 taijūkei\n\nDay three. How are your legs?\n\nCover: Katsushika Hokusai, “Fujimigahara in Owari Province” (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 588153
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 386121
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 430173
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 424876
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 440657
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 385738
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-21/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 358297
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-21/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-kyoto",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese is so polite you won’t notice the insult",
+   "kind": "photos",
+   "when": "2027-01-02T21:15",
+   "caption": "Japanese is so polite you won’t notice the insult 🍵\nぶぶ漬けいかがどす？ bubuzuke ikaga dosu? = would you like some tea on rice?\nええ時計してはりますなあ ee tokei shite harimasu nā = what a nice watch you have\n元気なお子さんですね genki na okosan desu ne = what a lively child\nピアノお上手ですね piano o‑jōzu desu ne = you play the piano so well\n日本語お上手ですね nihongo o‑jōzu desu ne = your Japanese is so good\nHas anyone praised your watch lately?\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 595542
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 492854
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 516008
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 496318
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 508907
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 418979
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-kyoto/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 441276
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-kyoto/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-20",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7229,6 +7738,378 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-20/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-emperor-monkey-hat",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "They called you a monkey in a hat",
+   "kind": "photos",
+   "when": "2027-01-02T22:30",
+   "caption": "They called you a monkey in a hat 🐒🎩\n沐猴而冠 mù hóu ér guàn = a monkey wearing a hat\n挂羊头卖狗肉 guà yáng tóu, mài gǒu ròu = hangs up a sheep’s head, sells dog meat\n黄鼠狼给鸡拜年 huángshǔláng gěi jī bàinián = a weasel wishing the hen a happy New Year\n狗咬吕洞宾 gǒu yǎo Lǚ Dòngbīn = the dog bit the saint\n鸡同鸭讲 jī tóng yā jiǎng = a chicken talking to a duck\nWhich animal is in your group chat?\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 401407
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 427071
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 467772
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 370089
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 388768
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 295618
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-monkey-hat/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 393433
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-monkey-hat/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-emperor-not-coming-back",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "He’s not coming back. Korean has five ways to say it",
+   "kind": "photos",
+   "when": "2027-01-03T18:00",
+   "caption": "He’s not coming back. Korean has five ways to say it 🌙\n물 건너갔다 mul geonneogatda = it has crossed the water\n엎지른 물 eopjireun mul = spilled water\n버스 떠났다 beoseu tteonatda = the bus has left\n김칫국부터 마신다 gimchitgukbuteo masinda = drinking the kimchi soup first\n고무신 거꾸로 신다 gomusin geokkuro sinda = putting your rubber shoes on backwards\nWhich one do you need to hear?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 451887
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 304315
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 410807
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 425339
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 363502
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 361590
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-not-coming-back/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 326541
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-not-coming-back/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-blocks-6",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Block by block 6 · Chinese words for the body",
+   "kind": "photos",
+   "when": "2027-01-03T18:30",
+   "caption": "In Chinese, a dimple is a \"wine nest\" 🍷😊\n酒窝 jiǔwō = dimple (酒 wine + 窝 nest)\n指甲 zhǐjia = fingernail (指 finger + 甲 armour)\n太阳穴 tàiyángxué = temple (on your head) (太阳 sun + 穴 cave)\nDo you have a 酒窝?\n#learnchinese #chinese #mandarin #hanzi #chinesewords #shihanzi",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-blocks-6/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 148840
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-6/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 141318
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-6/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 152299
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-6/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 154720
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-6/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 216574
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-blocks-6/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-14",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 14 · Japanese words for dishes",
+   "kind": "photos",
+   "when": "2027-01-03T18:30",
+   "caption": "In Japanese, a fried egg is a \"fried eyeball\" 🍳👁️\n親子丼 oyakodon = chicken and egg on rice (親 parent + 子 child + 丼 bowl)\n枝豆 edamame = edamame (枝 branch + 豆 bean)\n目玉焼き medamayaki = fried egg (目玉 eyeball + 焼き fried)\nWould you still order it?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-14/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 152845
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-14/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 213148
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-14/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 184271
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-14/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 196762
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-14/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 234275
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-14/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-hangul-side-eye-22",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean words for every K‑drama plot",
+   "kind": "photos",
+   "when": "2027-01-03T20:00",
+   "caption": "Every K‑drama plot in five words 📺\n\n재벌 jaebeol · 삼각관계 samgakgwangye · 출생의 비밀 chulsaengui bimil · 기억상실 gieoksangsil · 막장 makjang\n\nWhich drama has all five?\n\nCover: Shin Yun‑bok, “Ssanggeom daemu” (public domain).\n\n#learnkorean #korean #koreanwords #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 570804
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 387423
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 318792
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 329058
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 442179
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 559583
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-22/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 392142
+    }
+   ],
+   "thumb": "m/20261224-shihangul-hangul-side-eye-22/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-side-eye-34",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Chinese words for liars",
+   "kind": "photos",
+   "when": "2027-01-03T20:00",
+   "caption": "In Chinese, blaming someone else is \"throwing the pot\" 🍳\n\n借口 jièkǒu · 撒谎 sāhuǎng · 骗子 piànzi · 装傻 zhuāngshǎ · 甩锅 shuǎiguō\n\nWho threw a pot at you this week?\n\nCover: Bada Shanren (public domain).\n\n#learnchinese #mandarin #chineseslang #chinesecharacters #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 337791
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 464911
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 264943
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 196720
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 406777
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 283177
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-34/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 471390
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-side-eye-34/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-kanji-side-eye-22",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for cat people",
+   "kind": "photos",
+   "when": "2027-01-03T20:00",
+   "caption": "In Japanese, paw pads are \"meat balls\" 🐾\n\n猫派 nekoha · 肉球 nikukyū · 野良猫 noraneko · 爪研ぎ tsumetogi · 親バカ oyabaka\n\n猫派 or 犬派?\n\nCover: Utagawa Hiroshige, “Asakusa Ricefields and Torinomachi Festival” (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 533252
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 472590
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 428065
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 414731
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 417460
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 369042
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-22/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 364018
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-22/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-demons",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "He fights demons. Yours sends emails at 5:58",
+   "kind": "photos",
+   "when": "2027-01-03T21:15",
+   "caption": "He fights demons. Yours sends emails at 5:58 👹\n鬼上司 oni jōshi = demon boss\n鬼電 oniden = demon calls\n仕事の鬼 shigoto no oni = a demon of work\n鬼に金棒 oni ni kanabō = a demon with an iron club\n鬼の居ぬ間に洗濯 oni no inu ma ni sentaku = doing laundry while the demon is out\nTag nobody. Just think of them.\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 619984
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 428270
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 437940
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 440445
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 454846
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 458578
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-demons/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 412412
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-demons/thumb.jpg"
   },
   {
    "id": "20261223-shihangul-blocks-14",
@@ -7270,6 +8151,378 @@
    "thumb": "m/20261223-shihangul-blocks-14/thumb.jpg"
   },
   {
+   "id": "20261224-shihanzi-emperor-polite-stupid",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "How to call someone stupid in Chinese, politely",
+   "kind": "photos",
+   "when": "2027-01-03T22:30",
+   "caption": "How to call someone stupid in Chinese, politely 🙂\n大智若愚 dà zhì ruò yú = great wisdom looks like stupidity\n贵人多忘事 guìrén duō wàng shì = important people forget things\n难得糊涂 nán dé hútu = being muddled is a rare gift\n勇气可嘉 yǒngqì kě jiā = your courage deserves praise\n想象力真丰富 xiǎngxiànglì zhēn fēngfù = what a rich imagination\nWho are you sending this to?\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 788290
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 363053
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 249359
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 279809
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 359182
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 449653
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-polite-stupid/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 365590
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-polite-stupid/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-emperor-boss",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "What your Korean boss says, and what it means",
+   "kind": "photos",
+   "when": "2027-01-04T18:00",
+   "caption": "What your Korean boss says, and what it means 🏹\n시간 되면 하세요 sigan doemyeon haseyo = do it when you have time\n하나만 더 hanaman deo = just one more thing\n가족 같은 회사 gajok gateun hoesa = a company like a family\n내가 다 해봤어 naega da haebwasseo = I’ve done it all before\n좋은 게 좋은 거지 joeun ge joeun geoji = what’s good is good\nWhich one did you hear today?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 441696
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 357060
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 442855
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 476515
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 389195
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 302471
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-boss/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 339288
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-boss/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-blocks-7",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Block by block 7 · Chinese words for more animals",
+   "kind": "photos",
+   "when": "2027-01-04T18:30",
+   "caption": "In Chinese, a kangaroo is a \"pocket mouse\" 🦘\n袋鼠 dàishǔ = kangaroo (袋 pocket + 鼠 mouse)\n斑马 bānmǎ = zebra (斑 stripes + 马 horse)\n变色龙 biànsèlóng = chameleon (变 change + 色 colour + 龙 dragon)\nWhich one is the best name?\n#learnchinese #chinese #mandarin #hanzi #chinesewords #shihanzi",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-blocks-7/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 146839
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-7/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 166040
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-7/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 150762
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-7/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 195581
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-7/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 213955
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-blocks-7/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-15",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 15 · Japanese words for clothes",
+   "kind": "photos",
+   "when": "2027-01-04T18:30",
+   "caption": "In Japanese, gloves are \"hand bags\" 🧤\n手袋 tebukuro = gloves (手 hand + 袋 bag)\n靴下 kutsushita = socks (靴 shoe + 下 under)\n眼鏡 megane = glasses (眼 eye + 鏡 mirror)\nWhich one are you wearing?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-15/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 168920
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-15/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 168817
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-15/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 167282
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-15/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 187468
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-15/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 200968
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-15/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-hangul-side-eye-23",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean words for your first week at the gym",
+   "kind": "photos",
+   "when": "2027-01-04T20:00",
+   "caption": "Lost three kilos? Korean says they come back like a yo‑yo 🪀\n\n헬스장 helseujang · 근육통 geunyuktong · 뱃살 baetsal · 요요 yoyo · 치팅데이 chitingdei\n\nDay five. Are you still going?\n\nCover: Kim Hong‑do, “Ssireum” (public domain).\n\n#learnkorean #korean #koreanwords #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 573266
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 342447
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 467517
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 244156
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 431877
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 386659
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-23/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 367244
+    }
+   ],
+   "thumb": "m/20261224-shihangul-hangul-side-eye-23/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-side-eye-35",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Chinese words for bad luck",
+   "kind": "photos",
+   "when": "2027-01-04T20:00",
+   "caption": "Share a koi, get good luck. That’s the rule in China 🐟\n\n倒霉 dǎoméi · 水逆 shuǐnì · 踩雷 cǎiléi · 走运 zǒuyùn · 锦鲤 jǐnlǐ\n\nWhat do you need luck for this week?\n\nCover: Bada Shanren, “Fish” (public domain).\n\n#learnchinese #mandarin #chineseslang #chinesecharacters #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 333650
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 472671
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 228545
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 379692
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 342612
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 202233
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-35/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 469441
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-side-eye-35/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-kanji-side-eye-23",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for family drama",
+   "kind": "photos",
+   "when": "2027-01-04T20:00",
+   "caption": "Japanese has a word for never calling your mum 📞\n\n末っ子 suekko · 一人っ子 hitorikko · 反抗期 hankōki · 親不孝 oyafukō · 夫婦喧嘩 fūfugenka\n\nOldest, youngest or only child?\n\nCover: Ikeda Shōen, a calligraphy lesson (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 416166
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 429020
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 395676
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 444945
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 463460
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 481477
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-23/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 359662
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-23/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-fine",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "When she says “fine” in Japanese, run",
+   "kind": "photos",
+   "when": "2027-01-04T21:15",
+   "caption": "When she says “fine” in Japanese, run 🚩\n別に betsu ni = nothing in particular\n好きにすれば suki ni sureba = do whatever you like\n怒ってないよ okotte nai yo = I’m not angry\nもういい mō ii = that’s enough\nへえ、そうなんだ hē, sō nan da = oh, is that so\nWhich one have you heard this week?\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 477347
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 429348
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 469558
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 466036
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 488344
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 495439
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-fine/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 393723
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-fine/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-17",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7307,6 +8560,378 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-17/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-emperor-born-poor",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "He was born a poor farmer and became emperor. You?",
+   "kind": "photos",
+   "when": "2027-01-04T22:30",
+   "caption": "He was born poor and became emperor. What did you do today? 👑\n一事无成 yí shì wú chéng = not one thing achieved\n混日子 hùn rìzi = muddling through the days\n好吃懒做 hào chī lǎn zuò = loves eating, hates working\n游手好闲 yóu shǒu hào xián = idle hands, loves doing nothing\n扶不起的阿斗 fú bù qǐ de Ādǒu = Ah Dou, who can’t be propped up\nWhich one is you on a Sunday?\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 539740
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 342701
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 293200
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 524599
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 417866
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 280806
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-born-poor/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 371883
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-born-poor/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-emperor-polite-lies",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "“Let’s eat sometime” is a lie in Korean",
+   "kind": "photos",
+   "when": "2027-01-05T18:00",
+   "caption": "“Let’s eat sometime” is a lie in Korean 🍚\n밥 한번 먹자 bap hanbeon meokja = let’s eat together sometime\n거의 다 왔어 geoui da wasseo = I’m almost there\n연락할게 yeollakhalge = I’ll be in touch\n딱 한 잔만 ttak han janman = just one glass\n괜찮아 gwaenchana = it’s fine\nWhich one did you say this week?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 527182
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 222319
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 430098
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 307813
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 319387
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 437562
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-polite-lies/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 256779
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-polite-lies/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-blocks-8",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Block by block 8 · Chinese words for gadgets",
+   "kind": "photos",
+   "when": "2027-01-05T18:30",
+   "caption": "In Chinese, a power bank is a \"charging treasure\" 🔋\n手机 shǒujī = mobile phone (手 hand + 机 machine)\n飞机 fēijī = aeroplane (飞 flying + 机 machine)\n充电宝 chōngdiànbǎo = power bank (充 fill + 电 electricity + 宝 treasure)\nWhat’s your battery at right now?\n#learnchinese #chinese #mandarin #hanzi #chinesewords #shihanzi",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-blocks-8/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 145134
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-8/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 158297
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-8/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 156322
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-8/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 190380
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-8/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 214585
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-blocks-8/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-16",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 16 · Japanese words for places",
+   "kind": "photos",
+   "when": "2027-01-05T18:30",
+   "caption": "In Japanese, an airport is a \"sky harbour\" ✈️\n空港 kūkō = airport (空 sky + 港 harbour)\n水族館 suizokukan = aquarium (水 water + 族 family + 館 hall)\n動物園 dōbutsuen = zoo (動 moving + 物 thing + 園 garden)\nWhere would you go first?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-16/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 155881
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-16/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 164220
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-16/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 212761
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-16/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 211967
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-16/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 216739
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-16/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-hangul-side-eye-24",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean words for family life",
+   "kind": "photos",
+   "when": "2027-01-05T20:00",
+   "caption": "Korean has a name for the slap your mum gives your back 👋\n\n막내 mangnae · 잔소리 jansori · 등짝 스매싱 deungjjak seumaesing · 딸바보 ttalbabo · 효도 hyodo\n\nWho is the 막내 in your family?\n\nCover: Yi Am, “Mother Dog and Puppies” (public domain).\n\n#learnkorean #korean #koreanwords #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 608229
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 365561
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 331717
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 334503
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 447288
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 432100
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-24/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 387048
+    }
+   ],
+   "thumb": "m/20261224-shihangul-hangul-side-eye-24/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-side-eye-36",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Chinese words for people who can’t cope",
+   "kind": "photos",
+   "when": "2027-01-05T20:00",
+   "caption": "In Chinese, procrastination is an illness 🛋️\n\n路痴 lùchī · 脸盲 liǎnmáng · 健忘 jiànwàng · 迷糊 míhu · 拖延症 tuōyánzhèng\n\nWhich one are you? Answer later, obviously.\n\nCover: Liang Kai, “Splashed‑Ink Immortal” (public domain).\n\n#learnchinese #mandarin #chineseslang #chinesecharacters #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 389018
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 368867
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 434367
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 234570
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 310461
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 306373
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-36/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 479743
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-side-eye-36/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-kanji-side-eye-24",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for bad excuses",
+   "kind": "photos",
+   "when": "2027-01-05T20:00",
+   "caption": "Japanese has a word for hiding when the doorbell rings 🚪\n\n言い訳 iiwake · 仮病 kebyō · 居留守 irusu · 嘘つき usotsuki · 知らんぷり shiranpuri\n\nWhich one did you use this week?\n\nCover: Torii Kiyonaga, women at a teahouse (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 643896
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 363164
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 375413
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 455245
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 416980
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 437998
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-24/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 338289
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-24/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-dessert",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "He never skipped dessert. He became a god",
+   "kind": "photos",
+   "when": "2027-01-05T21:15",
+   "caption": "He never skipped dessert. He became a god 🍡\n花より団子 hana yori dango = dumplings over flowers\n腹が減っては戦ができぬ hara ga hette wa ikusa ga dekinu = you can’t fight a war on an empty stomach\n食べてすぐ寝ると牛になる tabete sugu neru to ushi ni naru = sleep after eating and you’ll turn into a cow\n残り物には福がある nokorimono ni wa fuku ga aru = there’s luck in leftovers\n腹八分目 hara hachibunme = stomach eight tenths full\nFlowers or dumplings?\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 403764
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 500544
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 449061
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 460363
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 475576
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 441572
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-dessert/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 449911
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-dessert/thumb.jpg"
   },
   {
    "id": "20261223-shihangul-blocks-19",
@@ -7348,6 +8973,378 @@
    "thumb": "m/20261223-shihangul-blocks-19/thumb.jpg"
   },
   {
+   "id": "20261224-shihanzi-emperor-dumped",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "He wrote 40,000 poems. None of them about you",
+   "kind": "photos",
+   "when": "2027-01-05T22:30",
+   "caption": "He wrote 40,000 poems. None of them about you 💔\n天涯何处无芳草 tiānyá hé chù wú fāngcǎo = fragrant grass grows everywhere\n自作多情 zì zuò duō qíng = making up the feelings yourself\n剃头挑子一头热 tìtóu tiāozi yì tóu rè = a barber’s load, hot at one end\n强扭的瓜不甜 qiǎng niǔ de guā bù tián = a melon torn off the vine isn’t sweet\n下一个更乖 xià yí ge gèng guāi = the next one will be nicer\nWhich one do you need to hear today?\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 441682
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 232339
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 207494
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 270213
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 379433
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 340840
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-dumped/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 278602
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-dumped/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-emperor-made-a-mat",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "You had all day. He made a mat",
+   "kind": "photos",
+   "when": "2027-01-06T18:00",
+   "caption": "You had all day. He made a mat 🧺\n손가락 하나 까딱 안 한다 songarak hana kkattak an handa = won’t lift a single finger\n강 건너 불구경 gang geonneo bulgugyeong = watching a fire across the river\n세월아 네월아 sewora newora = oh years, oh more years\n굼벵이 gumbengi = a grub\n게으름뱅이 geeureumbaengi = lazybones\nWhich one is you on a Sunday?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 534308
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 329899
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 567932
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 448412
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 471584
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 464098
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-made-a-mat/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 317397
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-made-a-mat/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-blocks-9",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Block by block 9 · Chinese words for weather",
+   "kind": "photos",
+   "when": "2027-01-06T18:30",
+   "caption": "In Chinese, a tornado is a dragon 🐉🌪️\n龙卷风 lóngjuǎnfēng = tornado (龙 dragon + 卷 rolling + 风 wind)\n闪电 shǎndiàn = lightning (闪 flash + 电 electricity)\n毛毛雨 máomaoyǔ = drizzle (毛毛 fine hair + 雨 rain)\nWhich one is outside your window?\n#learnchinese #chinese #mandarin #hanzi #chinesewords #shihanzi",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-blocks-9/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 144873
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-9/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 187029
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-9/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 167186
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-9/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 158829
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-9/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 217839
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-blocks-9/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-17",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 17 · Japanese words for the face",
+   "kind": "photos",
+   "when": "2027-01-06T18:30",
+   "caption": "In Japanese, a dimple is a \"smile hollow\" 😊\n笑窪 ekubo = dimple (笑 smile + 窪 hollow)\n八重歯 yaeba = crooked tooth (八重 double layer + 歯 tooth)\n欠伸 akubi = yawn (欠 lack + 伸 stretch)\nDid you yawn on the last one?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-17/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 170737
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-17/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 172635
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-17/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 208545
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-17/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 170236
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-17/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 205819
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-17/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-hangul-side-eye-25",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean words for clumsy people",
+   "kind": "photos",
+   "when": "2027-01-06T20:00",
+   "caption": "길치, 음치 or 몸치? Korean has a word for every kind of hopeless 🙈\n\n길치 gilchi · 음치 eumchi · 몸치 momchi · 건망증 geonmangjeung · 덜렁이 deolleongi\n\nBe honest, which one are you?\n\nCover: Kim Hong‑do, “Seodang” (public domain).\n\n#learnkorean #korean #koreanwords #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 575820
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 387998
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 426100
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 434375
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 284426
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 441233
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-25/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 370521
+    }
+   ],
+   "thumb": "m/20261224-shihangul-hangul-side-eye-25/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-side-eye-37",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Chinese words for C‑drama addicts",
+   "kind": "photos",
+   "when": "2027-01-06T20:00",
+   "caption": "In Chinese, you don’t watch a show. You chase it 📺\n\n追剧 zhuījù · 霸总 bàzǒng · 穿越 chuānyuè · 虐心 nüèxīn · 剧透 jùtòu\n\nWhich C‑drama should everyone watch?\n\nCover: Li Song, “Skeleton Puppet Play” (public domain).\n\n#learnchinese #mandarin #chineseslang #chinesecharacters #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 404461
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 339635
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 487260
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 243876
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 203695
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 310915
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-37/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 469592
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-side-eye-37/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-kanji-side-eye-25",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for a night of drinking",
+   "kind": "photos",
+   "when": "2027-01-06T20:00",
+   "caption": "In Japanese, a hangover is \"second‑day drunk\" 🍶\n\n乾杯 kanpai · 下戸 geko · 千鳥足 chidoriashi · 酔っ払い yopparai · 二日酔い futsukayoi\n\nAre you a 下戸?\n\nCover: Suzuki Harunobu, Daikoku at a party (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 620230
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 399416
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 423369
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 467319
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 402681
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 429955
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-25/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 334326
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-25/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-camera-on",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "What people see when your camera turns on",
+   "kind": "photos",
+   "when": "2027-01-06T21:15",
+   "caption": "What people see when your camera turns on 📸\n寝癖 neguse = sleeping habit\nすっぴん suppin = bare face\n仏頂面 butchōzura = a sulky Buddha’s face\nドヤ顔 doyagao = the “how about that?” face\n猫背 nekoze = cat’s back\nDid you just sit up straight?\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 539766
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 440461
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 423765
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 425609
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 461443
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 456417
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-camera-on/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 371144
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-camera-on/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-22",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7385,6 +9382,466 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-22/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-emperor-say-no",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "How to say no to an emperor",
+   "kind": "photos",
+   "when": "2027-01-06T22:30",
+   "caption": "How to say no to an emperor (or your boss) 🙅\n臣妾做不到啊 chénqiè zuò bú dào a = your concubine cannot do it!\n改天吧 gǎi tiān ba = another day\n再说吧 zài shuō ba = let’s talk about it later\n我尽量 wǒ jǐnliàng = I’ll do my best\n不好意思没看到 bù hǎoyìsi, méi kàndào = sorry, I didn’t see it\nWhich one do you use the most?\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 492522
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 512962
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 401201
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 174051
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 189969
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 392576
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-say-no/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 433295
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-say-no/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-emperor-cat-knows",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "This cat knows what you did",
+   "kind": "photos",
+   "when": "2027-01-07T18:00",
+   "caption": "This cat knows what you did 🐈\n고양이한테 생선을 맡기다 goyangihante saengseoneul matgida = leaving the fish with the cat\n까마귀 고기를 먹었나 kkamagwi gogireul meogeonna = did you eat crow meat?\n쥐뿔도 없다 jwippuldo eopda = doesn’t even have a rat’s horn\n소 잃고 외양간 고친다 so ilko oeyanggan gochinda = fixing the barn after losing the cow\n개 팔자가 상팔자 gae paljaga sangpalja = a dog has the best life\nWhich one is about you?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 482854
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 338176
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 317577
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 431666
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 454361
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 351355
+    },
+    {
+     "url": "m/20261224-shihangul-emperor-cat-knows/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 356090
+    }
+   ],
+   "thumb": "m/20261224-shihangul-emperor-cat-knows/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-blocks-10",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Block by block 10 · Chinese words for things at home",
+   "kind": "photos",
+   "when": "2027-01-07T18:30",
+   "caption": "In Chinese, the toilet is a \"horse bucket\" 🐴🪣\n马桶 mǎtǒng = toilet (马 horse + 桶 bucket)\n口红 kǒuhóng = lipstick (口 mouth + 红 red)\n空调 kōngtiáo = air conditioner (空 air + 调 adjust)\nWhich one made you laugh?\n#learnchinese #chinese #mandarin #hanzi #chinesewords #shihanzi",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-blocks-10/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 146799
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-10/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 148238
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-10/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 136868
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-10/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 155589
+    },
+    {
+     "url": "m/20261224-shihanzi-blocks-10/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 205805
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-blocks-10/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-blocks-18",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Block by block 18 · Japanese words for bugs",
+   "kind": "photos",
+   "when": "2027-01-07T18:30",
+   "caption": "In Japanese, a caterpillar is a \"potato bug\" 🐛🥔\n天道虫 tentōmushi = ladybird (天道 sun + 虫 bug)\n芋虫 imomushi = caterpillar (芋 potato + 虫 bug)\n百足 mukade = centipede (百 hundred + 足 feet)\nWhich one is allowed in your house?\n#learnjapanese #japanese #kanji #japanesewords #jlpt #shikanji",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shikanji-blocks-18/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 164567
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-18/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 182464
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-18/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 177224
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-18/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 180355
+    },
+    {
+     "url": "m/20261224-shikanji-blocks-18/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 206969
+    }
+   ],
+   "thumb": "m/20261224-shikanji-blocks-18/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-hangul-side-eye-26",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Korean words for life online",
+   "kind": "photos",
+   "when": "2027-01-07T20:00",
+   "caption": "Reading this without commenting? Korean calls that 눈팅 👀\n\n셀카 selka · 눈팅 nunting · 악플 akpeul · 꿀팁 kkultip · 짤 jjal\n\nProve you’re not a lurker 👇\n\nCover: Kim Hong‑do, “Jeomsim” (public domain).\n\n#learnkorean #korean #koreanwords #koreanlesson #shihangul",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 489280
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 294663
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 252058
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 294082
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 289920
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 413613
+    },
+    {
+     "url": "m/20261224-shihangul-hangul-side-eye-26/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 353890
+    }
+   ],
+   "thumb": "m/20261224-shihangul-hangul-side-eye-26/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-side-eye-38",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Chinese words for pet owners",
+   "kind": "photos",
+   "when": "2027-01-07T20:00",
+   "caption": "In Chinese, every pet owner is a \"poop‑scooping officer\" 🫡🐈\n\n猫奴 māonú · 铲屎官 chǎnshǐguān · 吸猫 xīmāo · 拆家 chāijiā · 遛狗 liùgǒu\n\nWhat’s your boss’s name? The furry one.\n\nCover: Bada Shanren, “Cat” (public domain).\n\n#learnchinese #mandarin #chineseslang #chinesecharacters #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 336550
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 328016
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 342815
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 306752
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 192901
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 639967
+    },
+    {
+     "url": "m/20261224-shihanzi-side-eye-38/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 478171
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-side-eye-38/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-kanji-side-eye-26",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Japanese words for clumsy people",
+   "kind": "photos",
+   "when": "2027-01-07T20:00",
+   "caption": "Japanese has a word for being direction‑deaf 🧭\n\n不器用 bukiyō · 方向音痴 hōkōonchi · 忘れ物 wasuremono · 台無し dainashi · 最悪 saiaku\n\nWhat did you leave on the train?\n\nCover: Toshinobu, Shōki and Daikoku playing a board game (The Met, public domain).\n\n#learnjapanese #japanese #kanji #jlpt #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 715251
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 474069
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 413429
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 439268
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 375360
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 429009
+    },
+    {
+     "url": "m/20261224-shikanji-kanji-side-eye-26/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 371745
+    }
+   ],
+   "thumb": "m/20261224-shikanji-kanji-side-eye-26/thumb.jpg"
+  },
+  {
+   "id": "20261224-shikanji-emperor-anime",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Learnt Japanese from anime? You sound like him",
+   "kind": "photos",
+   "when": "2027-01-07T21:15",
+   "caption": "Learnt Japanese from anime? You sound like him 😤\n貴様 kisama = honourable sir\n雑魚 zako = assorted small fish\nくたばれ kutabare = drop dead\nこの野郎 kono yarō = this guy\n身の程を知れ mi no hodo o shire = know your place\nWhich one did you learn first?\n#learnjapanese #japanese #kanji #japaneseproverb #shikanji",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 544703
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 496136
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 479740
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 493567
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 401426
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 440473
+    },
+    {
+     "url": "m/20261224-shikanji-emperor-anime/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 433734
+    }
+   ],
+   "thumb": "m/20261224-shikanji-emperor-anime/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihangul-blocks-23",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Block by block 23 · Korean words for love",
+   "kind": "photos",
+   "when": "2027-01-07T21:30",
+   "caption": "In Korean, a crush is \"half a pair\" of love 💔\n꽃미남 kkonminam = pretty boy (꽃 flower + 미남 handsome man)\n짝사랑 jjaksarang = a secret crush (짝 one half of a pair + 사랑 love)\n입맞춤 immatchum = kiss (입 mouth + 맞춤 matching)\nWho is your 꽃미남? Name one.\n#learnkorean #korean #hangul #koreanwords #koreanlesson #shihangul",
+   "theme": null,
+   "media": [
+    {
+     "url": "m/20261224-shihangul-blocks-23/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 116021
+    },
+    {
+     "url": "m/20261224-shihangul-blocks-23/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 174124
+    },
+    {
+     "url": "m/20261224-shihangul-blocks-23/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 182346
+    },
+    {
+     "url": "m/20261224-shihangul-blocks-23/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 165872
+    },
+    {
+     "url": "m/20261224-shihangul-blocks-23/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 202552
+    }
+   ],
+   "thumb": "m/20261224-shihangul-blocks-23/thumb.jpg"
+  },
+  {
+   "id": "20261224-shihanzi-emperor-ghosts",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "He hunts ghosts for a living. You have five",
+   "kind": "photos",
+   "when": "2027-01-07T22:30",
+   "caption": "He hunts ghosts for a living. Chinese has five for him 👻\n见鬼了 jiàn guǐ le = I’ve seen a ghost\n鬼才信 guǐ cái xìn = only a ghost would believe that\n酒鬼 jiǔguǐ = alcohol ghost\n鬼鬼祟祟 guǐguǐ suìsuì = sneaking like a ghost\n心里有鬼 xīnlǐ yǒu guǐ = there’s a ghost in your heart\nWho has a ghost in their heart?\n#learnchinese #mandarin #chineseidioms #chineseslang #shihanzi",
+   "theme": "Joke",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo01.jpg",
+     "name": "photo01.jpg",
+     "size": 449515
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo02.jpg",
+     "name": "photo02.jpg",
+     "size": 312701
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo03.jpg",
+     "name": "photo03.jpg",
+     "size": 209240
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo04.jpg",
+     "name": "photo04.jpg",
+     "size": 284263
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo05.jpg",
+     "name": "photo05.jpg",
+     "size": 299784
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo06.jpg",
+     "name": "photo06.jpg",
+     "size": 432222
+    },
+    {
+     "url": "m/20261224-shihanzi-emperor-ghosts/photo07.jpg",
+     "name": "photo07.jpg",
+     "size": 333507
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-emperor-ghosts/thumb.jpg"
   }
  ]
 }
