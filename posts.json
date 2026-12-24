@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T00:41",
+ "built": "2026-12-25T00:51",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -4815,6 +4815,25 @@
    "thumb": "m/20261223-shikanji-blocks-5/thumb.jpg"
   },
   {
+   "id": "20261225-shikanji-toilet-story-flush",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "You only wanted to flush · The Japanese toilet",
+   "kind": "video",
+   "when": "2026-12-25T19:30",
+   "caption": "How to flush a Japanese toilet when you can’t read the buttons 🚽\n\n流す nagasu = to flush\n音 oto = sound (only plays a flush)\n強 = strong\n非常 hijō = emergency\n\nWhich button would you have pressed?\n#learnjapanese #japanese #kanji #japantravel #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-toilet-story-flush/video.mp4",
+     "name": "video.mp4",
+     "size": 12588061
+    }
+   ],
+   "thumb": "m/20261225-shikanji-toilet-story-flush/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz06-side-eye-13-things-your-chinese-mum",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -5125,6 +5144,44 @@
     }
    ],
    "thumb": "m/20261223-shikanji-blocks-7/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-dog-story-good-boy",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Good boy · The tattoo that says dog",
+   "kind": "video",
+   "when": "2026-12-26T19:30",
+   "caption": "He got “big” tattooed in Chinese. One dot too many 🐕\n\n大 dà = big\n犬 quǎn = dog\n默 mò = silent (there is a dog in it)\n\nWould you have seen the dot?\n\nLearn to write Chinese with ShiHanzi. Link in bio.\n#learnchinese #mandarin #chinesetattoo #hanzi #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-dog-story-good-boy/video.mp4",
+     "name": "video.mp4",
+     "size": 13479594
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-dog-story-good-boy/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-samurai-story-the-line",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "The line · Forty people follow him",
+   "kind": "video",
+   "when": "2026-12-26T19:30",
+   "caption": "He wrote “samurai” on his jacket. Forty people lined up behind him 🥷\n\n侍 samurai = samurai\n待つ matsu = to wait\n最後尾 saikōbi = end of the line\n\nOne small stroke makes the difference. Did you see it?\n\nLearn to write Japanese with ShiKanji. Link in bio.\n#learnjapanese #japanese #kanji #samurai #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-samurai-story-the-line/video.mp4",
+     "name": "video.mp4",
+     "size": 20165802
+    }
+   ],
+   "thumb": "m/20261225-shikanji-samurai-story-the-line/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz07-side-eye-4-passive-aggressive-chine",
@@ -5439,6 +5496,63 @@
    "thumb": "m/20261223-shikanji-blocks-8/thumb.jpg"
   },
   {
+   "id": "20261225-shihangul-moon-story-take-the-moon",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Take the moon · The K-drama mother",
+   "kind": "video",
+   "when": "2026-12-27T19:30",
+   "caption": "He asked for her daughter in Korean. He got the moon 🌙\n\n달 dal = moon\n딸 ttal = daughter\n\nOne ㄷ or two? One of them gets you the moon.\n\nLearn to write Korean with ShiHangul. Link in bio.\n#learnkorean #korean #hangul #kdrama #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-moon-story-take-the-moon/video.mp4",
+     "name": "video.mp4",
+     "size": 13452409
+    }
+   ],
+   "thumb": "m/20261225-shihangul-moon-story-take-the-moon/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-kiss-story-may-i-ask",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "May I ask · He asked grandma for a kiss",
+   "kind": "video",
+   "when": "2026-12-27T19:30",
+   "caption": "One wrong tone in Chinese, and grandma says “finally” 💋\n\n请问 qǐngwèn = may I ask\n请吻 qǐng wěn = please kiss me\n问 wèn = ask: a mouth 口 at a door 门\n\nSay it out loud. Which one did you say?\n#learnchinese #mandarin #chinesetones #chineselesson #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-kiss-story-may-i-ask/video.mp4",
+     "name": "video.mp4",
+     "size": 6883097
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-kiss-story-may-i-ask/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-ghost-story-ghostnotincluded",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Ghost not included · The cheap flat",
+   "kind": "video",
+   "when": "2026-12-27T19:30",
+   "caption": "The rent in Tokyo was very cheap. Then the wall started writing 👻\n\n寒い samui = cold\n茶 cha = tea\n猫 neko = cat\n家賃 yachin = rent\n\nWould you still move in?\n#learnjapanese #japanese #kanji #tokyo #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-ghost-story-ghostnotincluded/video.mp4",
+     "name": "video.mp4",
+     "size": 9336453
+    }
+   ],
+   "thumb": "m/20261225-shikanji-ghost-story-ghostnotincluded/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-zz08-side-eye-8-chinese-insults-that-are",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -5739,6 +5853,44 @@
     }
    ],
    "thumb": "m/20261223-shikanji-blocks-6/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-boss-story-happy-birthday-wife",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Happy birthday, wife · The birthday card",
+   "kind": "video",
+   "when": "2026-12-28T19:30",
+   "caption": "He called his boss “wife” in Chinese. In writing 🎂\n\n老板 lǎobǎn = boss\n老婆 lǎopó = wife\n板 has wood 木 in it. 婆 has a woman 女 in it.\n\nWho would you trust with the card?\n#learnchinese #mandarin #chinesecharacters #chineselesson #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-boss-story-happy-birthday-wife/video.mp4",
+     "name": "video.mp4",
+     "size": 14687826
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-boss-story-happy-birthday-wife/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-sumo-story-daijoubu",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Daijoubu · He said yes to sumo",
+   "kind": "video",
+   "when": "2026-12-28T19:30",
+   "caption": "He knew one Japanese word. It got him into a sumo match 🍜\n\n大丈夫 daijōbu = it’s okay, yes, or no thanks\n無理 muri = no way\n\nOne word, and nobody knows if you said yes. How do you use it?\n\nA new word every day on your home screen, with ShiKanji. Link in bio.\n#learnjapanese #japanese #daijoubu #sumo #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-sumo-story-daijoubu/video.mp4",
+     "name": "video.mp4",
+     "size": 11912012
+    }
+   ],
+   "thumb": "m/20261225-shikanji-sumo-story-daijoubu/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz09-side-eye-9-chinese-words-for-people",
@@ -6073,6 +6225,63 @@
    "thumb": "m/20261223-shikanji-blocks-11/thumb.jpg"
   },
   {
+   "id": "20261225-shihangul-chicken-story-fire-chicken",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Fire chicken · He wanted water",
+   "kind": "video",
+   "when": "2026-12-29T19:30",
+   "caption": "He wrote “water” in Korean. She brought a blowtorch 🔥\n\n물 mul = water\n불 bul = fire\n불닭 buldak = fire chicken\n물냉면 mullaengmyeon = cold noodles in icy broth\n\nSame box, but fire has horns. Could you eat it?\n#learnkorean #korean #hangul #koreanfood #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-chicken-story-fire-chicken/video.mp4",
+     "name": "video.mp4",
+     "size": 18147090
+    }
+   ],
+   "thumb": "m/20261225-shihangul-chicken-story-fire-chicken/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-word-story-word-of-the-day",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "The word of the day · His cousin can’t read signs",
+   "kind": "video",
+   "when": "2026-12-29T19:30",
+   "caption": "Three Chinese signs you really want to be able to read 🌶️\n\n辣 là = spicy\n狗 gǒu = dog\n滑 huá = slippery\n跑 pǎo = run\n\nOne new word a day on your home screen, with ShiHanzi. Link in bio.\n#learnchinese #mandarin #chinesewords #hsk #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-word-story-word-of-the-day/video.mp4",
+     "name": "video.mp4",
+     "size": 13145329
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-word-story-word-of-the-day/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-redflags-story-redflags",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Red flags · He can’t read them",
+   "kind": "video",
+   "when": "2026-12-29T19:30",
+   "caption": "His girlfriend has red flags. He just can’t read them 🚩\n\n嘘 uso = lie\n束縛 sokubaku = controlling\n浮気 uwaki = cheating\n鈍感 donkan = clueless\n\nWhich flag would you spot first?\n#learnjapanese #japanese #kanji #redflags #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-redflags-story-redflags/video.mp4",
+     "name": "video.mp4",
+     "size": 10401386
+    }
+   ],
+   "thumb": "m/20261225-shikanji-redflags-story-redflags/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-19-side-eye-25-chinese-words-for-scaredy",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -6325,6 +6534,63 @@
     }
    ],
    "thumb": "m/20261214-shikanji-insults-that-sound-like-poetry-1/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-grandma-story-did-you-eat",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Did you eat? · The Korean grandma",
+   "kind": "video",
+   "when": "2026-12-30T19:30",
+   "caption": "Never say no to a Korean grandma 🍐\n\n배 bae = stomach, pear and boat\n배불러요 baebulleoyo = I’m full\n밥 먹었어? bap meogeosseo = did you eat? (also just hello)\n\nWhat does your grandma feed you?\n#learnkorean #korean #koreanfood #koreanlesson #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-grandma-story-did-you-eat/video.mp4",
+     "name": "video.mp4",
+     "size": 11370276
+    }
+   ],
+   "thumb": "m/20261225-shihangul-grandma-story-did-you-eat/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-rizz-story-big-face-small-eyes",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Big face, small eyes · The library note",
+   "kind": "video",
+   "when": "2026-12-30T19:30",
+   "caption": "He wrote her a compliment in Chinese. She sent him to an eye doctor 👁️\n\n眼 yǎn = eye\n脸 liǎn = face\n你眼大脸小 nǐ yǎn dà liǎn xiǎo = you have big eyes and a small face\n眼科 yǎnkē = eye clinic\n\nWould you have given him your WeChat?\n#learnchinese #mandarin #chinesecharacters #wechat #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-rizz-story-big-face-small-eyes/video.mp4",
+     "name": "video.mp4",
+     "size": 14974635
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-rizz-story-big-face-small-eyes/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-konbini-story-youdontworkhere",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "You don’t work here · The coupon",
+   "kind": "video",
+   "when": "2026-12-30T19:30",
+   "caption": "He went into a Japanese convenience store for one rice ball. Now he works there 🍙\n\nいらっしゃいませ irasshaimase = welcome\n店員 ten’in = shop assistant\n店長 tenchō = shop manager\n\nStaff say it to everyone. You don’t have to say it back.\n#learnjapanese #japanese #konbini #japantravel #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-konbini-story-youdontworkhere/video.mp4",
+     "name": "video.mp4",
+     "size": 10603899
+    }
+   ],
+   "thumb": "m/20261225-shikanji-konbini-story-youdontworkhere/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-22-side-eye-27-chinese-words-for-fake-fr",
@@ -6638,6 +6904,63 @@
     }
    ],
    "thumb": "m/20261223-shihanzi-blocks-3/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-coffee-story-nosebleed",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Nosebleed, please · The Seoul café",
+   "kind": "video",
+   "when": "2026-12-31T19:30",
+   "caption": "He ordered a nosebleed in Korean. The whole café stood up ☕\n\n커피 keopi = coffee\n코피 kopi = nosebleed\n\nIn Korea, a nosebleed means you work too hard. One little line did that.\n\nPractise writing both in ShiHangul. Link in bio.\n#learnkorean #korean #hangul #seoul #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-coffee-story-nosebleed/video.mp4",
+     "name": "video.mp4",
+     "size": 13344081
+    }
+   ],
+   "thumb": "m/20261225-shihangul-coffee-story-nosebleed/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-clock-story-the-clock",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "The clock · The worst gift for a Chinese grandma",
+   "kind": "video",
+   "when": "2026-12-31T19:30",
+   "caption": "Never give a Chinese grandma a clock 🕰️\n\n送钟 sòng zhōng = give a clock\n送终 sòng zhōng = see someone off at the end of their life\n绿帽子 lǜ màozi = green hat: his wife is cheating\n福 fú = fortune, hung upside down because 倒 dào sounds like 到 dào, arrived\n\nWhat would you bring instead?\n#learnchinese #mandarin #chineseculture #chinesenewyear #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-clock-story-the-clock/video.mp4",
+     "name": "video.mp4",
+     "size": 11638254
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-clock-story-the-clock/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-sushi-story-todays-price",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Today’s price · Nine plates of sushi",
+   "kind": "video",
+   "when": "2026-12-31T19:30",
+   "caption": "If a sushi menu says 時価, read this before you order 🍣\n\n時価 jika = today’s price\n玉子 tamago = egg\n割り勘 warikan = splitting the bill\n\nHow many plates would you have had?\n\nLook up any kanji by drawing it in ShiKanji. Link in bio.\n#learnjapanese #japanese #sushi #japantravel #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-sushi-story-todays-price/video.mp4",
+     "name": "video.mp4",
+     "size": 11440843
+    }
+   ],
+   "thumb": "m/20261225-shikanji-sushi-story-todays-price/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-24-side-eye-29-chinese-words-for-the-gro",
