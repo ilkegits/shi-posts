@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T17:35",
+ "built": "2026-12-25T17:48",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -5476,6 +5476,25 @@
    "thumb": "m/20261220-shihanzi-emperor-lose-your-head/thumb.jpg"
   },
   {
+   "id": "20261225-shikanji-reel2-ja-goback",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 行ってきます Go and come back (light)",
+   "kind": "video",
+   "when": "2026-12-26T22:30",
+   "caption": "What Japanese people say every time they leave the house 🚪\n\n行ってきます itte kimasu = I'm off! (I'll go and come back.)\nいってらっしゃい itterasshai = Have a good day! (Go and come back.)\n\nSay it to your door tomorrow morning.\n#learnjapanese #japanese #japanesephrases #jlptn5 #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-goback/video.mp4",
+     "name": "video.mp4",
+     "size": 1433856
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-goback/thumb.jpg"
+  },
+  {
    "id": "20261220-shihangul-read-korean-thick-face",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -5708,6 +5727,25 @@
    "thumb": "m/20261222-shihanzi-newread-eat-goods/thumb.jpg"
   },
   {
+   "id": "20261225-shikanji-reel2-ja-anime-10",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "10 Japanese words every anime fan should know (light)",
+   "kind": "video",
+   "when": "2026-12-27T21:15",
+   "caption": "10 Japanese words every anime fan should know ⚔️\n\n仲間 nakama = your crew\nまさか masaka = no way!\n任せろ makasero = leave it to me!\n\nSay each one twice. How many did you know without subtitles?\n#learnjapanese #japanese #anime #animejapanese #shikanji",
+   "theme": "Anime",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-anime-10/video.mp4",
+     "name": "video.mp4",
+     "size": 3061900
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-anime-10/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-10",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -5794,6 +5832,25 @@
     }
    ],
    "thumb": "m/20261220-shihanzi-emperor-good-person/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-reel2-ja-noeyes",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 目がない No eyes for sweets (blue)",
+   "kind": "video",
+   "when": "2026-12-27T22:30",
+   "caption": "In Japanese, you have \"no eyes\" for the things you love 🍰\n\n甘い物に目がない。 amai mono ni me ga nai = I can't resist sweets.\n目 me = eye, ない nai = there are none\n\nWhat do you have no eyes for?\n#learnjapanese #japanese #kanji #japaneselesson #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-noeyes/video.mp4",
+     "name": "video.mp4",
+     "size": 1612131
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-noeyes/thumb.jpg"
   },
   {
    "id": "20261222-shihangul-read-korean-high-nose",
@@ -6127,6 +6184,25 @@
    "thumb": "m/20261223-shikanji-kanji-side-eye-16/thumb.jpg"
   },
   {
+   "id": "20261225-shihanzi-reel2-zh-squid",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 7 · 炒鱿鱼 Stir-fried squid (white)",
+   "kind": "video",
+   "when": "2026-12-28T21:15",
+   "caption": "Getting fired in Chinese sounds like dinner 🦑\n\n他被炒鱿鱼了。 tā bèi chǎo yóuyú le = He got fired.\n炒 chǎo stir-fry + 鱿鱼 yóuyú squid\n\nSquid curls up in the pan like the bedroll a worker packed when he had to go.\n\nWould you have understood it?\n#learnchinese #mandarin #chineseslang #mandarinchinese #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-reel2-zh-squid/video.mp4",
+     "name": "video.mp4",
+     "size": 1428887
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-reel2-zh-squid/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-21",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -6164,6 +6240,44 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-21/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-reel2-ko-learner-10",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "10 Korean phrases every learner should know (purple)",
+   "kind": "video",
+   "when": "2026-12-28T22:30",
+   "caption": "10 Korean phrases every learner should know 🇰🇷\n\n얼마예요? eolmayeyo = How much is it?\n이거 주세요 igeo juseyo = This one, please\n다시 말해 주세요 dasi malhae juseyo = Please say that again\n\nSave this for your first trip to Korea. Which one do you know already?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Basics",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-reel2-ko-learner-10/video.mp4",
+     "name": "video.mp4",
+     "size": 3676946
+    }
+   ],
+   "thumb": "m/20261225-shihangul-reel2-ko-learner-10/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-reel2-ja-breakfast",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 朝飯前 Before breakfast (light)",
+   "kind": "video",
+   "when": "2026-12-28T22:30",
+   "caption": "\"Piece of cake\" in Japanese? It's before breakfast 🍚\n\nそんなの朝飯前だよ。 sonna no asameshi mae da yo = That? Piece of cake.\n朝 morning + 飯 meal + 前 before\n\nPractise reading kanji in ShiKanji. Link in bio.\n#learnjapanese #japanese #kanji #japanesephrases #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-breakfast/video.mp4",
+     "name": "video.mp4",
+     "size": 1653901
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-breakfast/thumb.jpg"
   },
   {
    "id": "20261222-shihangul-read-korean-belly-ache",
@@ -6467,6 +6581,25 @@
    "thumb": "m/20261223-shikanji-kanji-side-eye-18/thumb.jpg"
   },
   {
+   "id": "20261225-shihanzi-reel2-zh-walkslowly",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 8 · 慢走 Walk slowly (red)",
+   "kind": "video",
+   "when": "2026-12-29T21:15",
+   "caption": "Why does everyone in China tell you to walk slowly? 🚶\n\n慢走 mànzǒu = take care (word for word: walk slowly)\n慢 màn slow + 走 zǒu walk\n\nYou'll hear it when you leave a shop, a restaurant or a friend's home. Just say 再见 zàijiàn.\n\nPractise reading it in ShiHanzi. Link in bio.\n#learnchinese #mandarin #chinesephrases #hsk1 #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-reel2-zh-walkslowly/video.mp4",
+     "name": "video.mp4",
+     "size": 1581330
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-reel2-zh-walkslowly/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-13",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -6504,6 +6637,25 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-13/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-reel2-ja-neck",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 首になった Became a neck (blue)",
+   "kind": "video",
+   "when": "2026-12-29T22:30",
+   "caption": "He said \"I became a neck\". He meant something worse 😬\n\n昨日、首になった。 kinō, kubi ni natta = I got fired yesterday.\n首 kubi = neck, なった natta = became\n\nDid you guess it before the end?\n#learnjapanese #japanese #kanji #japaneseslang #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-neck/video.mp4",
+     "name": "video.mp4",
+     "size": 1463632
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-neck/thumb.jpg"
   },
   {
    "id": "20261222-shihangul-read-korean-heavy-mouth",
@@ -6905,6 +7057,63 @@
    "thumb": "m/20261223-shihangul-blocks-18/thumb.jpg"
   },
   {
+   "id": "20261225-shihanzi-reel2-zh-cdrama-10",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "10 Chinese words every C-drama fan should know (red)",
+   "kind": "video",
+   "when": "2026-12-30T22:30",
+   "caption": "10 Chinese words every C-drama fan should know 🏯\n\n皇上 huángshang = Your Majesty\n放肆 fàngsì = How dare you!\n江湖 jiānghú = the martial arts world (rivers and lakes)\n\nSay each one twice, with the attitude. Which drama taught you the most?\n#learnchinese #mandarin #cdrama #chinesedrama #shihanzi",
+   "theme": "C-drama",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-reel2-zh-cdrama-10/video.mp4",
+     "name": "video.mp4",
+     "size": 3178545
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-reel2-zh-cdrama-10/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-reel2-ja-wideface",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 顔が広い Wide face (light)",
+   "kind": "video",
+   "when": "2026-12-30T22:30",
+   "caption": "If someone in Japan says your face is wide, say thank you 🙂\n\n彼女は顔が広い。 kanojo wa kao ga hiroi = She knows everyone.\n顔 kao = face, 広い hiroi = wide\n\nTag the friend with the widest face.\n#learnjapanese #japanese #kanji #japaneselesson #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-wideface/video.mp4",
+     "name": "video.mp4",
+     "size": 1459418
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-wideface/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-reel2-ko-shoot",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 내가 쏠게 I’ll shoot (light)",
+   "kind": "video",
+   "when": "2026-12-30T23:15",
+   "caption": "In Korea, \"I'll shoot\" is a very nice thing to hear 🍖\n\n오늘은 내가 쏠게! oneureun naega ssolge = It's on me today!\n쏘다 ssoda = to shoot, and to treat someone\n\nTag the friend who should say this next.\n#learnkorean #korean #koreanphrases #hangul #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-reel2-ko-shoot/video.mp4",
+     "name": "video.mp4",
+     "size": 1383288
+    }
+   ],
+   "thumb": "m/20261225-shihangul-reel2-ko-shoot/thumb.jpg"
+  },
+  {
    "id": "20261223-shihanzi-blocks-3",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -7099,6 +7308,44 @@
    "thumb": "m/20261223-shihangul-hangul-side-eye-19/thumb.jpg"
   },
   {
+   "id": "20261225-shihanzi-reel2-zh-westsun",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 9 · 太阳从西边出来了 Sun in the west (white)",
+   "kind": "video",
+   "when": "2026-12-31T21:15",
+   "caption": "What to say in Chinese when your lazy friend gets up at 6 🌅\n\n今天太阳从西边出来了？ jīntiān tàiyáng cóng xībiān chūlái le\n= Did the sun rise in the west today?\n\nSend this to the friend who is never on time.\n#learnchinese #mandarin #chinesephrases #chineselesson #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-reel2-zh-westsun/video.mp4",
+     "name": "video.mp4",
+     "size": 1713192
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-reel2-zh-westsun/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-reel2-ja-naruto-10",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "10 Japanese words every Naruto fan should know (blue)",
+   "kind": "video",
+   "when": "2026-12-31T21:15",
+   "caption": "What the names in Naruto really mean 🍥\n\n火影 hokage = fire shadow\n写輪眼 sharingan = copy wheel eye\n暁 akatsuki = dawn\n千鳥 chidori = a thousand birds\n\nWhich one surprised you?\n\nFan-made language lesson by ShiKanji.\n#learnjapanese #japanese #naruto #kanji #shikanji",
+   "theme": "Anime",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-naruto-10/video.mp4",
+     "name": "video.mp4",
+     "size": 3316749
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-naruto-10/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-11",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7136,6 +7383,44 @@
     }
    ],
    "thumb": "m/20261223-shihangul-blocks-11/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-reel2-ja-catpaws",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 猫の手も借りたい Borrow a cat’s paws (blue)",
+   "kind": "video",
+   "when": "2026-12-31T22:30",
+   "caption": "So busy that you would hire a cat 🐾\n\n忙しくて猫の手も借りたい！ isogashikute neko no te mo karitai = I'm so busy, I need any help I can get!\n猫 neko = cat, 手 te = hand, 借りたい karitai = want to borrow\n\nWould your cat be any help?\n#learnjapanese #japanese #kanji #catsofinstagram #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-reel2-ja-catpaws/video.mp4",
+     "name": "video.mp4",
+     "size": 1784356
+    }
+   ],
+   "thumb": "m/20261225-shikanji-reel2-ja-catpaws/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-reel2-ko-wind",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 바람맞았어 Hit by the wind (purple)",
+   "kind": "video",
+   "when": "2026-12-31T23:15",
+   "caption": "How do you say \"I got stood up\" in Korean? 🌬️\n\n나 어제 바람맞았어. na eoje barammajasseo = I got stood up yesterday.\n바람 baram wind + 맞다 matda to get hit\n\nUse it when: 소개팅 어땠어? (How was the blind date?)\n\nPractise reading Korean in ShiHangul. Link in bio.\n#learnkorean #korean #koreanslang #hangul #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-reel2-ko-wind/video.mp4",
+     "name": "video.mp4",
+     "size": 1428631
+    }
+   ],
+   "thumb": "m/20261225-shihangul-reel2-ko-wind/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-emperor-six-years",
@@ -7480,6 +7765,25 @@
    "thumb": "m/20261224-shikanji-emperor-snooze/thumb.jpg"
   },
   {
+   "id": "20261225-shihanzi-reel2-zh-backdoor",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 10 · 走后门 The back door (red)",
+   "kind": "video",
+   "when": "2027-01-01T21:15",
+   "caption": "How do you say \"he pulled strings\" in Chinese? 🚪\n\n走后门 zǒu hòumén = to use connections\n走 walk + 后 back + 门 door\n\nUse it: 听说是走后门。 (I heard he pulled strings.)\n\nDo you know someone who came in this way?\n#learnchinese #mandarin #chineseslang #chinesecharacters #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-reel2-zh-backdoor/video.mp4",
+     "name": "video.mp4",
+     "size": 1670579
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-reel2-zh-backdoor/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-16",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7566,6 +7870,25 @@
     }
    ],
    "thumb": "m/20261224-shihanzi-emperor-resolutions/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-reel2-ko-nosoup",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 국물도 없어 Not even soup (light)",
+   "kind": "video",
+   "when": "2027-01-01T23:15",
+   "caption": "The Korean way to say \"last chance\": not even soup 🍲\n\n다음엔 국물도 없어! daeumen gungmuldo eopseo = Next time, you get nothing!\n국물 gungmul = broth, 도 do = even\n\nWho is on their last chance with you?\n#learnkorean #korean #koreanphrases #koreanlesson #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-reel2-ko-nosoup/video.mp4",
+     "name": "video.mp4",
+     "size": 1496612
+    }
+   ],
+   "thumb": "m/20261225-shihangul-reel2-ko-nosoup/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-emperor-side-dish",
@@ -7977,6 +8300,25 @@
     }
    ],
    "thumb": "m/20261224-shihanzi-emperor-monkey-hat/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-reel2-ko-eye",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 눈에 넣어도 안 아파 In my eye (purple)",
+   "kind": "video",
+   "when": "2027-01-02T23:15",
+   "caption": "What Korean grandmas say about their grandkids 👁️\n\n눈에 넣어도 안 아파. nune neoeodo an apa = She's the apple of my eye.\nWord for word: even if I put her in my eye, it wouldn't hurt.\n\nWho would you say this about?\n#learnkorean #korean #hangul #koreanlesson #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-reel2-ko-eye/video.mp4",
+     "name": "video.mp4",
+     "size": 1616880
+    }
+   ],
+   "thumb": "m/20261225-shihangul-reel2-ko-eye/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-emperor-not-coming-back",
