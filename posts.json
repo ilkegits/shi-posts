@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T03:01",
+ "built": "2026-12-25T03:05",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -4815,6 +4815,44 @@
    "thumb": "m/20261223-shikanji-blocks-5/thumb.jpg"
   },
   {
+   "id": "20261225-shihangul-idol-story-look-only-at-me",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Look only at me · The cardboard idol",
+   "kind": "video",
+   "when": "2026-12-25T19:30",
+   "caption": "His girlfriend only had eyes for her K-pop star. So he learned three blocks of Korean 💙\n\n나 na = me\n만 man = only\n봐 bwa = look\n나만 봐 naman bwa = look only at me\n\nWho does your partner look at?\n\nLearn to write Korean with ShiHangul. Link in bio.\n#learnkorean #korean #hangul #kpop #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-idol-story-look-only-at-me/video.mp4",
+     "name": "video.mp4",
+     "size": 10355968
+    }
+   ],
+   "thumb": "m/20261225-shihangul-idol-story-look-only-at-me/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihanzi-redlight-zh-redlight-zh",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Wrong red light · The restaurant in Chongqing",
+   "kind": "video",
+   "when": "2026-12-25T19:30",
+   "caption": "He thought it was a restaurant. It was a love hotel 🏮\n\n休息 xiūxi = rest\n住宿 zhùsù = stay the night\n情侣 qínglǚ = lovers\n迷路 mílù = get lost\n\nWhich sign would have fooled you?\n\nDraw any character in ShiHanzi and see what it means. Link in bio.\n#learnchinese #mandarin #chinesecharacters #chongqing #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-redlight-zh-redlight-zh/video.mp4",
+     "name": "video.mp4",
+     "size": 9128763
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-redlight-zh-redlight-zh/thumb.jpg"
+  },
+  {
    "id": "20261225-shikanji-toilet-story-flush",
    "brand": "shikanji",
    "app": "ShiKanji",
@@ -7225,6 +7263,25 @@
     }
    ],
    "thumb": "m/20261224-shikanji-blocks-12/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-redlight-story-redlight",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Wrong red light · The restaurant in Shibuya",
+   "kind": "video",
+   "when": "2027-01-01T19:30",
+   "caption": "He thought it was a restaurant. It was a love hotel 🏮\n\n休憩 kyūkei = rest\n宿泊 shukuhaku = stay the night\n恋人 koibito = lovers\n迷子 maigo = lost\n\nWhich sign would have fooled you?\n\nDraw any kanji in ShiKanji and see what it means. Link in bio.\n#learnjapanese #japanese #kanji #shibuya #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-redlight-story-redlight/video.mp4",
+     "name": "video.mp4",
+     "size": 8853668
+    }
+   ],
+   "thumb": "m/20261225-shikanji-redlight-story-redlight/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-17-side-eye-24-chinese-words-for-your-di",
