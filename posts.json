@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T19:30",
+ "built": "2026-12-26T19:31",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -7473,6 +7473,25 @@
    "thumb": "m/20261224-shihanzi-emperor-resolutions/thumb.jpg"
   },
   {
+   "id": "20261226-shikanji-reel2-ja-facefire",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 顔から火が出た Fire from my face (light)",
+   "kind": "video",
+   "when": "2027-01-01T22:30",
+   "caption": "So embarrassed that fire came out of my face 🔥\n\n恥ずかしくて、顔から火が出た。 hazukashikute, kao kara hi ga deta = I was so embarrassed.\n顔 kao = face, 火 hi = fire, 出た deta = came out\n\nDid you ever call your teacher Mum?\n#learnjapanese #japanese #kanji #japanesephrases #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shikanji-reel2-ja-facefire/video.mp4",
+     "name": "video.mp4",
+     "size": 1858501
+    }
+   ],
+   "thumb": "m/20261226-shikanji-reel2-ja-facefire/thumb.jpg"
+  },
+  {
    "id": "20261225-shihangul-reel2-ko-nosoup",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7815,6 +7834,25 @@
    "thumb": "m/20261224-shikanji-emperor-kyoto/thumb.jpg"
   },
   {
+   "id": "20261226-shihanzi-reel2-zh-chicken",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 11 · 落汤鸡 Chicken in soup (white)",
+   "kind": "video",
+   "when": "2027-01-02T21:15",
+   "caption": "No umbrella? In Chinese, you're now a chicken in soup 🐔\n\n我淋成了落汤鸡。 wǒ lín chéng le luòtāngjī = I got soaked in the rain.\n落 luò fall + 汤 tāng soup + 鸡 jī chicken\n\nWould you have understood it?\n#learnchinese #mandarin #chinesephrases #chineselesson #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-reel2-zh-chicken/video.mp4",
+     "name": "video.mp4",
+     "size": 1659686
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-reel2-zh-chicken/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-20",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -7901,6 +7939,25 @@
     }
    ],
    "thumb": "m/20261224-shihanzi-emperor-monkey-hat/thumb.jpg"
+  },
+  {
+   "id": "20261226-shikanji-reel2-ja-water",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 水に流そう Wash it away (blue)",
+   "kind": "video",
+   "when": "2027-01-02T22:30",
+   "caption": "The Japanese way to forgive a friend 💧\n\nもう、水に流そう。 mō, mizu ni nagasō = Let's put it behind us.\n水 mizu = water, 流す nagasu = to wash away\n\nWho do you need to send this to?\n#learnjapanese #japanese #kanji #japaneselesson #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shikanji-reel2-ja-water/video.mp4",
+     "name": "video.mp4",
+     "size": 1600400
+    }
+   ],
+   "thumb": "m/20261226-shikanji-reel2-ja-water/thumb.jpg"
   },
   {
    "id": "20261225-shihangul-reel2-ko-eye",
@@ -8245,6 +8302,25 @@
    "thumb": "m/20261224-shikanji-emperor-demons/thumb.jpg"
   },
   {
+   "id": "20261226-shihanzi-reel2-zh-blackpot",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 12 · 背黑锅 The black pot (red)",
+   "kind": "video",
+   "when": "2027-01-03T21:15",
+   "caption": "Your coworker messed up. You got the black pot 🍳\n\n又是我背黑锅！ yòu shì wǒ bēi hēiguō = I'm taking the blame again!\n背 bēi carry + 黑 hēi black + 锅 guō pot\n\nPractise reading it in ShiHanzi. Link in bio.\n#learnchinese #mandarin #chineseslang #mandarinchinese #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-reel2-zh-blackpot/video.mp4",
+     "name": "video.mp4",
+     "size": 1622712
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-reel2-zh-blackpot/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-14",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -8331,6 +8407,44 @@
     }
    ],
    "thumb": "m/20261224-shihanzi-emperor-polite-stupid/thumb.jpg"
+  },
+  {
+   "id": "20261226-shikanji-reel2-ja-oil",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "Read Japanese · 油を売ってる Selling oil (light)",
+   "kind": "video",
+   "when": "2027-01-03T22:30",
+   "caption": "Why is your Japanese boss asking if you sell oil? 🛢️\n\nまた油を売ってるの？ mata abura o utteru no = Are you slacking off again?\n油 abura = oil, 売る uru = to sell\n\nLong ago, oil sellers stood and chatted with their customers while the oil slowly dripped.\n\nPractise reading kanji in ShiKanji. Link in bio.\n#learnjapanese #japanese #kanji #japaneseslang #shikanji",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shikanji-reel2-ja-oil/video.mp4",
+     "name": "video.mp4",
+     "size": 1557410
+    }
+   ],
+   "thumb": "m/20261226-shikanji-reel2-ja-oil/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihangul-reel2-ko-seaweed",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 미역국 먹었어 Ate seaweed soup (light)",
+   "kind": "video",
+   "when": "2027-01-03T23:15",
+   "caption": "Never eat this soup before an exam in Korea 🍜\n\n나 시험에서 미역국 먹었어. na siheomeseo miyeokguk meogeosseo = I failed the exam.\n미역국 miyeokguk = seaweed soup. It's slippery, so you \"slip\" on the test.\n\nWould you risk a bowl?\n#learnkorean #korean #koreanphrases #hangul #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shihangul-reel2-ko-seaweed/video.mp4",
+     "name": "video.mp4",
+     "size": 1616476
+    }
+   ],
+   "thumb": "m/20261226-shihangul-reel2-ko-seaweed/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-emperor-boss",
@@ -8656,6 +8770,25 @@
    "thumb": "m/20261224-shikanji-emperor-fine/thumb.jpg"
   },
   {
+   "id": "20261226-shihanzi-reel2-zh-hindleg",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "New Read 13 · 拖后腿 Hind leg (white)",
+   "kind": "video",
+   "when": "2027-01-04T21:15",
+   "caption": "What to say in Chinese before a group project 🦵\n\n别拖我后腿！ bié tuō wǒ hòutuǐ = Don't hold me back!\n拖 tuō drag + 后 hòu back + 腿 tuǐ leg\n\nSend this to your teammate. Nicely.\n#learnchinese #mandarin #chinesephrases #chinesecharacters #shihanzi",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-reel2-zh-hindleg/video.mp4",
+     "name": "video.mp4",
+     "size": 1456280
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-reel2-zh-hindleg/thumb.jpg"
+  },
+  {
    "id": "20261223-shihangul-blocks-17",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -8742,6 +8875,25 @@
     }
    ],
    "thumb": "m/20261224-shihanzi-emperor-born-poor/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihangul-reel2-ko-airplane",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 비행기 태우지 마 On an airplane (purple)",
+   "kind": "video",
+   "when": "2027-01-04T23:15",
+   "caption": "What Koreans say when you compliment them too much ✈️\n\n비행기 태우지 마! bihaenggi taeuji ma = Stop flattering me!\n비행기 bihaenggi = airplane, 태우다 taeuda = to give someone a ride\n\nPractise reading Korean in ShiHangul. Link in bio.\n#learnkorean #korean #koreanslang #koreanlesson #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shihangul-reel2-ko-airplane/video.mp4",
+     "name": "video.mp4",
+     "size": 1423480
+    }
+   ],
+   "thumb": "m/20261226-shihangul-reel2-ko-airplane/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-emperor-polite-lies",
@@ -9153,6 +9305,25 @@
     }
    ],
    "thumb": "m/20261224-shihanzi-emperor-dumped/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihangul-reel2-ko-footfire",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Read Korean · 발등에 불 Fire on my foot (light)",
+   "kind": "video",
+   "when": "2027-01-05T23:15",
+   "caption": "The deadline is tomorrow. In Korean, your foot is on fire 🔥\n\n발등에 불이 떨어졌어! baldeunge buri tteoreojyeosseo = I'm almost out of time!\n발등 baldeung = top of the foot, 불 bul = fire\n\nTag the friend who always starts the night before.\n#learnkorean #korean #koreanphrases #hangul #shihangul",
+   "theme": "Read",
+   "media": [
+    {
+     "url": "m/20261226-shihangul-reel2-ko-footfire/video.mp4",
+     "name": "video.mp4",
+     "size": 1551152
+    }
+   ],
+   "thumb": "m/20261226-shihangul-reel2-ko-footfire/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-emperor-made-a-mat",
