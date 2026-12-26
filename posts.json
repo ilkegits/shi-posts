@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T02:33",
+ "built": "2026-12-26T02:41",
  "posts": [
   {
    "id": "20261213-shihanzi-01-name-meanings-1",
@@ -4090,25 +4090,6 @@
    "thumb": "m/20261213-shihanzi-zz17-deep-words-chinese-idioms-with-a-wh/thumb.jpg"
   },
   {
-   "id": "20261224-shihanzi-flower-story",
-   "brand": "shihanzi",
-   "app": "ShiHanzi",
-   "color": "#B23A2C",
-   "name": "Flower · He ordered pig brain",
-   "kind": "video",
-   "when": "2026-12-24T15:30",
-   "caption": "He knew one character on the menu: 花, flower. It was not a flower 🧠\n\n烤脑花 kǎo nǎohuā = grilled pig brain\n花 huā = flower\n脑 nǎo = brain\n牛肉面 niúròumiàn = beef noodles\n\nWould you eat it? 👇\n\nLearn to write Chinese with ShiHanzi. Link in bio.\n#learnchinese #mandarin #chinesefood #hanzi #shihanzi",
-   "theme": "Story",
-   "media": [
-    {
-     "url": "m/20261224-shihanzi-flower-story/video.mp4",
-     "name": "video.mp4",
-     "size": 42618175
-    }
-   ],
-   "thumb": "m/20261224-shihanzi-flower-story/thumb.jpg"
-  },
-  {
    "id": "20261222-shihangul-hangul-side-eye-16",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -4815,63 +4796,6 @@
    "thumb": "m/20261223-shikanji-blocks-5/thumb.jpg"
   },
   {
-   "id": "20261225-shihangul-idol-story-look-only-at-me",
-   "brand": "shihangul",
-   "app": "ShiHangul",
-   "color": "#7F3378",
-   "name": "Look only at me · The cardboard idol",
-   "kind": "video",
-   "when": "2026-12-25T19:30",
-   "caption": "His girlfriend only had eyes for her K-pop star. So he learned three blocks of Korean 💙\n\n나 na = me\n만 man = only\n봐 bwa = look\n나만 봐 naman bwa = look only at me\n\nWho does your partner look at?\n\nLearn to write Korean with ShiHangul. Link in bio.\n#learnkorean #korean #hangul #kpop #shihangul",
-   "theme": "Story",
-   "media": [
-    {
-     "url": "m/20261225-shihangul-idol-story-look-only-at-me/video.mp4",
-     "name": "video.mp4",
-     "size": 10355968
-    }
-   ],
-   "thumb": "m/20261225-shihangul-idol-story-look-only-at-me/thumb.jpg"
-  },
-  {
-   "id": "20261225-shihanzi-redlight-zh-redlight-zh",
-   "brand": "shihanzi",
-   "app": "ShiHanzi",
-   "color": "#B23A2C",
-   "name": "Wrong red light · The restaurant in Chongqing",
-   "kind": "video",
-   "when": "2026-12-25T19:30",
-   "caption": "He thought it was a restaurant. It was a love hotel 🏮\n\n休息 xiūxi = rest\n住宿 zhùsù = stay the night\n情侣 qínglǚ = lovers\n迷路 mílù = get lost\n\nWhich sign would have fooled you?\n\nDraw any character in ShiHanzi and see what it means. Link in bio.\n#learnchinese #mandarin #chinesecharacters #chongqing #shihanzi",
-   "theme": "Story",
-   "media": [
-    {
-     "url": "m/20261225-shihanzi-redlight-zh-redlight-zh/video.mp4",
-     "name": "video.mp4",
-     "size": 9128763
-    }
-   ],
-   "thumb": "m/20261225-shihanzi-redlight-zh-redlight-zh/thumb.jpg"
-  },
-  {
-   "id": "20261225-shikanji-toilet-story-flush",
-   "brand": "shikanji",
-   "app": "ShiKanji",
-   "color": "#27408B",
-   "name": "You only wanted to flush · The Japanese toilet",
-   "kind": "video",
-   "when": "2026-12-25T19:30",
-   "caption": "How to flush a Japanese toilet when you can’t read the buttons 🚽\n\n流す nagasu = to flush\n音 oto = sound (only plays a flush)\n強 = strong\n非常 hijō = emergency\n\nWhich button would you have pressed?\n#learnjapanese #japanese #kanji #japantravel #shikanji",
-   "theme": "Story",
-   "media": [
-    {
-     "url": "m/20261225-shikanji-toilet-story-flush/video.mp4",
-     "name": "video.mp4",
-     "size": 12588061
-    }
-   ],
-   "thumb": "m/20261225-shikanji-toilet-story-flush/thumb.jpg"
-  },
-  {
    "id": "20261213-shihanzi-zz06-side-eye-13-things-your-chinese-mum",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -5182,6 +5106,25 @@
     }
    ],
    "thumb": "m/20261223-shikanji-blocks-7/thumb.jpg"
+  },
+  {
+   "id": "20261225-shihangul-idol-story-look-only-at-me",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Look only at me · The cardboard idol",
+   "kind": "video",
+   "when": "2026-12-26T19:30",
+   "caption": "His girlfriend only had eyes for her K-pop star. So he learned three blocks of Korean 💙\n\n나 na = me\n만 man = only\n봐 bwa = look\n나만 봐 naman bwa = look only at me\n\nWho does your partner look at?\n\nLearn to write Korean with ShiHangul. Link in bio.\n#learnkorean #korean #hangul #kpop #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihangul-idol-story-look-only-at-me/video.mp4",
+     "name": "video.mp4",
+     "size": 10355968
+    }
+   ],
+   "thumb": "m/20261225-shihangul-idol-story-look-only-at-me/thumb.jpg"
   },
   {
    "id": "20261225-shihanzi-dog-story-good-boy",
@@ -5986,6 +5929,25 @@
     }
    ],
    "thumb": "m/20261225-shikanji-sumo-story-daijoubu/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihangul-honey-story-honey",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "Honey · He called his boss honey",
+   "kind": "video",
+   "when": "2026-12-28T19:30",
+   "caption": "He picked up the phone in Korean and called his boss “honey” 📞\n\n여보세요 yeoboseyo = hello (on the phone)\n여보 yeobo = honey, darling\n\nTwo blocks short, and you’re married.\n\nLearn to write Korean with ShiHangul. Link in bio.\n#learnkorean #korean #hangul #koreanlesson #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihangul-honey-story-honey/video.mp4",
+     "name": "video.mp4",
+     "size": 3827346
+    }
+   ],
+   "thumb": "m/20261226-shihangul-honey-story-honey/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-zz09-side-eye-9-chinese-words-for-people",
@@ -7550,6 +7512,25 @@
    "thumb": "m/20261224-shikanji-blocks-12/thumb.jpg"
   },
   {
+   "id": "20261224-shihanzi-flower-story",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Flower · He ordered pig brain",
+   "kind": "video",
+   "when": "2027-01-01T19:30",
+   "caption": "He knew one character on the menu: 花, flower. It was not a flower 🧠\n\n烤脑花 kǎo nǎohuā = grilled pig brain\n花 huā = flower\n脑 nǎo = brain\n牛肉面 niúròumiàn = beef noodles\n\nWould you eat it? 👇\n\nLearn to write Chinese with ShiHanzi. Link in bio.\n#learnchinese #mandarin #chinesefood #hanzi #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261224-shihanzi-flower-story/video.mp4",
+     "name": "video.mp4",
+     "size": 14403134
+    }
+   ],
+   "thumb": "m/20261224-shihanzi-flower-story/thumb.jpg"
+  },
+  {
    "id": "20261225-shikanji-redlight-story-redlight",
    "brand": "shikanji",
    "app": "ShiKanji",
@@ -7567,6 +7548,25 @@
     }
    ],
    "thumb": "m/20261225-shikanji-redlight-story-redlight/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihangul-town-ko-in-this-town",
+   "brand": "shihangul",
+   "app": "ShiHangul",
+   "color": "#7F3378",
+   "name": "In this town · Everybody watches K-dramas",
+   "kind": "video",
+   "when": "2027-01-01T19:30",
+   "caption": "In this town, everybody watches K-dramas. Nobody can read Korean 📺\n\n헉 heok = the gasp when you’re shocked\n헉헉 heokheok = panting\n다음 주에 계속 daeum jue gyesok = to be continued next week\n\nWhat does everybody do in your town?\n#learnkorean #korean #hangul #kdrama #shihangul",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihangul-town-ko-in-this-town/video.mp4",
+     "name": "video.mp4",
+     "size": 7823151
+    }
+   ],
+   "thumb": "m/20261226-shihangul-town-ko-in-this-town/thumb.jpg"
   },
   {
    "id": "20261213-shihanzi-17-side-eye-24-chinese-words-for-your-di",
@@ -8018,6 +8018,44 @@
    "thumb": "m/20261224-shikanji-blocks-13/thumb.jpg"
   },
   {
+   "id": "20261225-shihanzi-redlight-zh-redlight-zh",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Wrong red light · The restaurant in Chongqing",
+   "kind": "video",
+   "when": "2027-01-02T19:30",
+   "caption": "He thought it was a restaurant. It was a love hotel 🏮\n\n休息 xiūxi = rest\n住宿 zhùsù = stay the night\n情侣 qínglǚ = lovers\n迷路 mílù = get lost\n\nWhich sign would have fooled you?\n\nDraw any character in ShiHanzi and see what it means. Link in bio.\n#learnchinese #mandarin #chinesecharacters #chongqing #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shihanzi-redlight-zh-redlight-zh/video.mp4",
+     "name": "video.mp4",
+     "size": 9128763
+    }
+   ],
+   "thumb": "m/20261225-shihanzi-redlight-zh-redlight-zh/thumb.jpg"
+  },
+  {
+   "id": "20261225-shikanji-toilet-story-flush",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "You only wanted to flush · The Japanese toilet",
+   "kind": "video",
+   "when": "2027-01-02T19:30",
+   "caption": "How to flush a Japanese toilet when you can’t read the buttons 🚽\n\n流す nagasu = to flush\n音 oto = sound (only plays a flush)\n強 = strong\n非常 hijō = emergency\n\nWhich button would you have pressed?\n#learnjapanese #japanese #kanji #japantravel #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261225-shikanji-toilet-story-flush/video.mp4",
+     "name": "video.mp4",
+     "size": 12588061
+    }
+   ],
+   "thumb": "m/20261225-shikanji-toilet-story-flush/thumb.jpg"
+  },
+  {
    "id": "20261213-shihanzi-25-side-eye-19-things-relatives-ask-at-c",
    "brand": "shihanzi",
    "app": "ShiHanzi",
@@ -8448,6 +8486,44 @@
    "thumb": "m/20261224-shikanji-blocks-14/thumb.jpg"
   },
   {
+   "id": "20261226-shihanzi-beef-story-beef",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Beef · Two noodle shops, one wall",
+   "kind": "video",
+   "when": "2027-01-03T19:30",
+   "caption": "Two noodle shops have beef. Over how to write “noodles” 🍜\n\n牛肉面 niúròumiàn = beef noodles, simplified\n牛肉麵 = the same word, traditional\n面 has 9 strokes. 麵 has 20, and wheat 麥 inside it.\n\nSimplified or traditional: which one are you learning?\n\nShiHanzi teaches both. Link in bio.\n#learnchinese #mandarin #chinesecharacters #traditionalchinese #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-beef-story-beef/video.mp4",
+     "name": "video.mp4",
+     "size": 10463330
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-beef-story-beef/thumb.jpg"
+  },
+  {
+   "id": "20261226-shikanji-kevin-story-naruto",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "I’m Naruto · Kevin has lost his mind",
+   "kind": "video",
+   "when": "2027-01-03T19:30",
+   "caption": "Kevin painted “ninja boss” on his back. Everybody ran 🔥\n\n火影 hokage = the village leader in Naruto\n火事 kaji = a building on fire\nなると naruto = the fish cake with the pink swirl in ramen\n\nWhich anime made you want to learn Japanese?\n\nDraw any kanji in ShiKanji and see what it means. Link in bio.\n#learnjapanese #japanese #kanji #anime #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shikanji-kevin-story-naruto/video.mp4",
+     "name": "video.mp4",
+     "size": 10077829
+    }
+   ],
+   "thumb": "m/20261226-shikanji-kevin-story-naruto/thumb.jpg"
+  },
+  {
    "id": "20261224-shihangul-hangul-side-eye-22",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -8857,6 +8933,44 @@
     }
    ],
    "thumb": "m/20261224-shikanji-blocks-15/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihanzi-tea-story-tea-story",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "First bitter, then sweet · The tea house",
+   "kind": "video",
+   "when": "2027-01-04T19:30",
+   "caption": "He pointed at a word he couldn’t read. It said “bitter” 🍵\n\n苦 kǔ = bitter\n吃苦 chī kǔ = eat bitterness: work through hard times\n先苦后甜 xiān kǔ hòu tián = first bitter, then sweet\n\nHow long have you been learning?\n\nDraw it and write it in ShiHanzi. Link in bio.\n#learnchinese #mandarin #chinesecharacters #chinesetea #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-tea-story-tea-story/video.mp4",
+     "name": "video.mp4",
+     "size": 13503723
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-tea-story-tea-story/thumb.jpg"
+  },
+  {
+   "id": "20261226-shikanji-sharingan-story-iknewit",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "I knew it · Kevin sees the future",
+   "kind": "video",
+   "when": "2027-01-04T19:30",
+   "caption": "Kevin thinks he can see the future. He can just read the signs 👁️\n\n注意 chūi = caution\n頭上注意 zujō chūi = watch your head\n足元注意 ashimoto chūi = watch your step\nペンキ塗りたて penki nuritate = wet paint\n\nWhich one would have got you?\n#learnjapanese #japanese #kanji #anime #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shikanji-sharingan-story-iknewit/video.mp4",
+     "name": "video.mp4",
+     "size": 9279559
+    }
+   ],
+   "thumb": "m/20261226-shikanji-sharingan-story-iknewit/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-hangul-side-eye-23",
@@ -9270,6 +9384,44 @@
    "thumb": "m/20261224-shikanji-blocks-16/thumb.jpg"
   },
   {
+   "id": "20261226-shihanzi-town-story-in-this-town",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "In this town · Everybody speaks Chinese",
+   "kind": "video",
+   "when": "2027-01-05T19:30",
+   "caption": "In this town, everybody speaks Chinese. Except me 🥟\n\n吃了吗 chī le ma = have you eaten? (also just hello)\n多喝热水 duō hē rè shuǐ = drink more hot water\n我来 wǒ lái = I’ve got it! (you shout it at the bill)\n\nWho pays in your family?\n#learnchinese #mandarin #chineseculture #inthistown #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-town-story-in-this-town/video.mp4",
+     "name": "video.mp4",
+     "size": 10877860
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-town-story-in-this-town/thumb.jpg"
+  },
+  {
+   "id": "20261226-shikanji-town-ja-in-this-town",
+   "brand": "shikanji",
+   "app": "ShiKanji",
+   "color": "#27408B",
+   "name": "In this town · Nobody ever goes first",
+   "kind": "video",
+   "when": "2027-01-05T19:30",
+   "caption": "In this town, nobody ever goes first 🙇\n\nどうぞ dōzo = after you\nすみません sumimasen = excuse me, sorry\nお先に osaki ni = I’m going first\n先 saki = first, ahead. Six strokes.\n\nWould you take the last dumpling?\n#learnjapanese #japanese #kanji #inthistown #shikanji",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shikanji-town-ja-in-this-town/video.mp4",
+     "name": "video.mp4",
+     "size": 9869794
+    }
+   ],
+   "thumb": "m/20261226-shikanji-town-ja-in-this-town/thumb.jpg"
+  },
+  {
    "id": "20261224-shihangul-hangul-side-eye-24",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -9681,6 +9833,25 @@
    "thumb": "m/20261224-shikanji-blocks-17/thumb.jpg"
   },
   {
+   "id": "20261226-shihanzi-hongkong-story-same-bed",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "Same bed · The Hong Kong flat",
+   "kind": "video",
+   "when": "2027-01-06T19:30",
+   "caption": "A Mandarin speaker and a Cantonese speaker share one bed. Neither understands the other 🛏️\n\n是 shì = yes in Mandarin, but it sounds like “poop” in Cantonese\n係 hai6 = yes in Cantonese, but it sounds like “hi” in Mandarin\n房租 = rent. Written down, they both get it.\n\nMandarin or Cantonese: which one are you learning?\n\nShiHanzi has both. Link in bio.\n#learnchinese #cantonese #mandarin #hongkong #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-hongkong-story-same-bed/video.mp4",
+     "name": "video.mp4",
+     "size": 11202361
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-hongkong-story-same-bed/thumb.jpg"
+  },
+  {
    "id": "20261224-shihangul-hangul-side-eye-25",
    "brand": "shihangul",
    "app": "ShiHangul",
@@ -10090,6 +10261,25 @@
     }
    ],
    "thumb": "m/20261224-shikanji-blocks-18/thumb.jpg"
+  },
+  {
+   "id": "20261226-shihanzi-town-four-in-this-town-four",
+   "brand": "shihanzi",
+   "app": "ShiHanzi",
+   "color": "#B23A2C",
+   "name": "In this town · Nobody says the number four",
+   "kind": "video",
+   "when": "2027-01-07T19:30",
+   "caption": "In this town, nobody says the number four 🤫\n\n四 sì = four\n死 sǐ = death\n\nOnly the tone is different. That’s why many buildings in China skip the 4th floor.\n\nSay four out loud. Are you sure that was four?\n#learnchinese #mandarin #chinesetones #inthistown #shihanzi",
+   "theme": "Story",
+   "media": [
+    {
+     "url": "m/20261226-shihanzi-town-four-in-this-town-four/video.mp4",
+     "name": "video.mp4",
+     "size": 8132207
+    }
+   ],
+   "thumb": "m/20261226-shihanzi-town-four-in-this-town-four/thumb.jpg"
   },
   {
    "id": "20261224-shihangul-hangul-side-eye-26",
